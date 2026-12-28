@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" width="360" height="540" role="img" aria-labelledby="title desc">
+<title id="title">Lp(a)HORIZON: forecast and trial hazard ratios</title>
+<desc id="desc">Diamonds show simulated forecasts. Circles show randomized estimates. The vertical line at one marks equal hazards.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="18.00" y="31" font-family="Segoe UI, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#122f33" text-anchor="start">Lp(a)HORIZON  /  Hazard ratio</text>
+<text x="23.00" y="67" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#006b60" text-anchor="start">Lower hazard</text>
+<text x="195.81" y="67" font-family="Segoe UI, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#506769" text-anchor="middle">No effect</text>
+<text x="337.00" y="67" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#b84419" text-anchor="end">Higher hazard</text>
+<line x1="23.00" y1="157" x2="23.00" y2="187" stroke="#dce6e2" stroke-width="1"/>
+<line x1="23.00" y1="329" x2="23.00" y2="359" stroke="#dce6e2" stroke-width="1"/>
+<line x1="23.00" y1="222" x2="23.00" y2="252" stroke="#dce6e2" stroke-width="1"/>
+<line x1="23.00" y1="394" x2="23.00" y2="424" stroke="#dce6e2" stroke-width="1"/>
+<text x="23.00" y="474" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#506769" text-anchor="middle">0.80</text>
+<line x1="114.21" y1="157" x2="114.21" y2="187" stroke="#dce6e2" stroke-width="1"/>
+<line x1="114.21" y1="329" x2="114.21" y2="359" stroke="#dce6e2" stroke-width="1"/>
+<line x1="114.21" y1="222" x2="114.21" y2="252" stroke="#dce6e2" stroke-width="1"/>
+<line x1="114.21" y1="394" x2="114.21" y2="424" stroke="#dce6e2" stroke-width="1"/>
+<text x="114.21" y="474" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#506769" text-anchor="middle">0.90</text>
+<line x1="195.81" y1="157" x2="195.81" y2="187" stroke="#64817f" stroke-width="1.7"/>
+<line x1="195.81" y1="329" x2="195.81" y2="359" stroke="#64817f" stroke-width="1.7"/>
+<line x1="195.81" y1="222" x2="195.81" y2="252" stroke="#64817f" stroke-width="1.7"/>
+<line x1="195.81" y1="394" x2="195.81" y2="424" stroke="#64817f" stroke-width="1.7"/>
+<text x="195.81" y="474" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#122f33" text-anchor="middle">1.00</text>
+<line x1="269.62" y1="157" x2="269.62" y2="187" stroke="#dce6e2" stroke-width="1"/>
+<line x1="269.62" y1="329" x2="269.62" y2="359" stroke="#dce6e2" stroke-width="1"/>
+<line x1="269.62" y1="222" x2="269.62" y2="252" stroke="#dce6e2" stroke-width="1"/>
+<line x1="269.62" y1="394" x2="269.62" y2="424" stroke="#dce6e2" stroke-width="1"/>
+<text x="269.62" y="474" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#506769" text-anchor="middle">1.10</text>
+<line x1="337.00" y1="157" x2="337.00" y2="187" stroke="#dce6e2" stroke-width="1"/>
+<line x1="337.00" y1="329" x2="337.00" y2="359" stroke="#dce6e2" stroke-width="1"/>
+<line x1="337.00" y1="222" x2="337.00" y2="252" stroke="#dce6e2" stroke-width="1"/>
+<line x1="337.00" y1="394" x2="337.00" y2="424" stroke="#dce6e2" stroke-width="1"/>
+<text x="337.00" y="474" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#506769" text-anchor="middle">1.20</text>
+<line x1="23.00" y1="452" x2="337.00" y2="452" stroke="#a6bbb6" stroke-width="1"/>
+<line x1="18.00" y1="268" x2="342.00" y2="268" stroke="#dae3df" stroke-width="1"/>
+<text x="18.00" y="118" font-family="Segoe UI, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#122f33" text-anchor="start">Primary · Four-component MACE</text>
+<text x="18.00" y="152" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#b84419" text-anchor="start">Forecast</text>
+<text x="342.00" y="152" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#b84419" text-anchor="end">0.88  (0.86–0.90)  PPI</text>
+<line x1="79.01" y1="172" x2="114.21" y2="172" stroke="#b84419" stroke-width="3"/>
+<line x1="79.01" y1="166" x2="79.01" y2="178" stroke="#b84419" stroke-width="2"/>
+<line x1="114.21" y1="166" x2="114.21" y2="178" stroke="#b84419" stroke-width="2"/>
+<g transform="translate(96.81 172)" fill="#b84419" stroke="white" stroke-width="1.6"><path d="M0 -10 L10 0 L0 10 L-10 0 Z"/></g>
+<text x="18.00" y="217" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#006b60" text-anchor="start">Trial</text>
+<text x="342.00" y="217" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#006b60" text-anchor="end">1.02  (0.90–1.15)  CI</text>
+<line x1="114.21" y1="237" x2="304.04" y2="237" stroke="#006b60" stroke-width="3"/>
+<line x1="114.21" y1="231" x2="114.21" y2="243" stroke="#006b60" stroke-width="2"/>
+<line x1="304.04" y1="231" x2="304.04" y2="243" stroke="#006b60" stroke-width="2"/>
+<g transform="translate(211.14 237)" fill="#006b60" stroke="white" stroke-width="1.6"><circle r="8"/></g>
+<text x="18.00" y="290" font-family="Segoe UI, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#122f33" text-anchor="start">Secondary · Three-component MACE</text>
+<text x="18.00" y="324" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#b84419" text-anchor="start">Forecast</text>
+<text x="342.00" y="324" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#b84419" text-anchor="end">0.90  (0.89–0.92)  PPI</text>
+<line x1="105.56" y1="344" x2="131.23" y2="344" stroke="#b84419" stroke-width="3"/>
+<line x1="105.56" y1="338" x2="105.56" y2="350" stroke="#b84419" stroke-width="2"/>
+<line x1="131.23" y1="338" x2="131.23" y2="350" stroke="#b84419" stroke-width="2"/>
+<g transform="translate(114.21 344)" fill="#b84419" stroke="white" stroke-width="1.6"><path d="M0 -10 L10 0 L0 10 L-10 0 Z"/></g>
+<text x="18.00" y="389" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#006b60" text-anchor="start">Trial</text>
+<text x="342.00" y="389" font-family="Segoe UI, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#006b60" text-anchor="end">1.01  (0.88–1.16)  CI</text>
+<line x1="96.81" y1="409" x2="310.75" y2="409" stroke="#006b60" stroke-width="3"/>
+<line x1="96.81" y1="403" x2="96.81" y2="415" stroke="#006b60" stroke-width="2"/>
+<line x1="310.75" y1="403" x2="310.75" y2="415" stroke="#006b60" stroke-width="2"/>
+<g transform="translate(203.51 409)" fill="#006b60" stroke="white" stroke-width="1.6"><circle r="8"/></g>
+<text x="18.00" y="505" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#506769" text-anchor="start">PPI: simulation percentile interval</text>
+<text x="18.00" y="526" font-family="Segoe UI, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#506769" text-anchor="start">CI: trial confidence interval   ·   Log scale</text>
+</svg>

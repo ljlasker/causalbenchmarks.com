@@ -1,0 +1,57 @@
+.intFeature{display:flex;align-items:center;gap:24px;padding:18px 24px;margin-top:24px}
+.intFeature strong{display:block;font:normal 26px/1.2 var(--serif);margin:4px 0}
+.intFeature img{width:23%;height:auto}
+.intFeature .link{white-space:nowrap;margin-left:auto}
+.intFeature:hover{border-color:var(--green)}
+.surveyTabs .switch{flex-wrap:wrap;max-width:100%}
+.salt .panel{margin:14px 0 22px;padding:clamp(16px,3vw,32px)}
+.salt h2{font:normal clamp(23px,2.6vw,32px)/1.2 var(--serif);letter-spacing:-.02em}
+.salt p{max-width:84ch;margin:10px 0 14px}
+.saltNav,.saltFilters{display:flex;gap:12px 22px;align-items:center;flex-wrap:wrap;margin:18px 0}
+.saltNav a{color:var(--green);font-weight:600}
+.saltNav a:hover,.saltNav a[aria-current=true]{text-decoration:underline;text-underline-offset:5px}
+.saltFilters .select,.saltFilters select{max-width:100%;min-width:0}
+#ipChoices{min-width:0;max-width:100%}
+#ipGraph .saltRow{grid-template-columns:185px minmax(0,1fr) 212px}
+@media(max-width:830px){#ipGraph .saltRow{grid-template-columns:1fr auto}}
+.saltResult{padding:12px 16px;background:var(--pale);border-left:3px solid var(--green);color:var(--dark)}
+.saltScroll{overflow:auto;margin:16px 0}
+.salt table{width:100%;font-size:14px;white-space:nowrap;border-collapse:collapse}
+.salt th,.salt td{text-align:right;padding:9px;border-bottom:1px solid var(--rule)}
+.salt thead th{background:#f0f5f2}
+.salt th:first-child{text-align:left}
+.salt tbody th{font-weight:550}
+.salt details{border-top:1px solid var(--rule);padding-top:13px;margin-top:12px}
+.salt summary{font-weight:600;color:var(--green)}
+.ivBar,.ivLegend{display:flex;align-items:center}
+.ivBar{height:10px;min-width:145px;border-radius:2px;overflow:hidden}
+.ivLegend{flex-wrap:wrap;gap:8px 18px;font-size:14px}
+.ivLegend span:before{content:"";width:10px;height:10px;display:inline-block;margin-right:6px}
+.ivBar i{height:100%}
+.ivBar i:first-child,.ivLegend span:first-child:before{background:#117662}
+.ivBar i:nth-child(2),.ivLegend span:nth-child(2):before{background:#c7d3d6}
+.ivBar i:nth-child(3),.ivLegend span:nth-child(3):before{background:#bc502c}
+.saltRow{display:grid;grid-template-columns:185px minmax(0,1fr) 190px;align-items:center;gap:22px;font-weight:550}
+.saltRow>span:last-child{text-align:right}
+.saltRow small{display:block;color:var(--muted);font-weight:400}
+.saltTrack{height:56px;position:relative;color:#235677}
+.saltTrack>*{position:absolute}
+.saltTrack i,.saltTrack u{top:0;bottom:0;background:#e2f2e9}
+.saltTrack u{border-left:1px solid #809390}
+.saltTrack u+u{border-left:2px dashed var(--green)}
+.saltTrack b{top:calc(50% - 2px);background:currentColor;height:4px;border-radius:3px}
+.saltTrack em{top:50%;transform:translate(-50%,-50%);width:14px;height:14px;border:1px solid white;background:currentColor;border-radius:50%}
+.saltTrack .hit{color:var(--green);border-radius:2px;transform:translate(-50%,-50%) rotate(45deg)}
+.saltAxis .saltTrack{height:27px;border-top:1px solid var(--rule)}
+.saltAxis .saltTrack span{top:4px;font-size:13px;color:var(--muted);transform:translateX(-50%)}
+@media(max-width:830px){
+ .intFeature{flex-wrap:wrap;gap:10px;padding:17px}
+ .intFeature img{width:45%}
+ .saltRow{grid-template-columns:1fr auto;font-size:13px;gap:6px;padding:6px 0}
+ .saltTrack{grid-row:2;grid-column:1/-1;height:34px;margin:0 12px}
+ .saltAxis{padding:0;display:block}
+ .saltFilters .select,.saltFilters select{width:100%}
+ .saltFilters select{font-size:14px}
+ .surveyTabs .switch a{padding:7px 10px;font-size:13px}
+}
+@media(max-width:430px){.intFeature img{display:none}.intFeature .link{margin:0}.saltRow>span{overflow-wrap:anywhere}}

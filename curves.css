@@ -1,0 +1,12 @@
+.cvQuestion .select,.cvQuestion select{max-width:100%;text-overflow:ellipsis}
+.cvSets{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 16px}
+.cvSets button{padding:18px 15px;min-width:0;text-align:left;background:white;border:1px solid var(--rule);border-radius:12px}
+.cvSets button[aria-pressed=true]{background:var(--pale);box-shadow:inset 0 0 0 2px var(--green)}
+.cvSets strong{display:block;font:normal 32px/1.5 var(--serif);color:var(--green)}
+.cvPlot{overflow:auto}
+.cvPlot svg{display:block;width:100%;min-width:530px;fill:var(--muted);font:14px var(--sans)}
+.cvRange{display:flex;gap:20px;align-items:center;margin:18px 0}
+.cvRange input{flex:1;accent-color:var(--green)}
+.cv details{margin:20px 0}
+.cv summary{font-weight:600;cursor:pointer}
+@media(max-width:690px){.cvSets{grid-template-columns:1fr;gap:6px}.cvSets button{padding:10px 14px}.cvSets strong{display:inline;margin-left:10px;font-size:21px}.cvSets small{display:block}}

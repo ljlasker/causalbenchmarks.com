@@ -1,0 +1,17 @@
+family,trial,comparisons,minimum,maximum,trial_style,sparse,intervals
+Nutrition,Bath 0974,8,24,24,0,8,0
+Nutrition,Bath 1366,24,25,29,0,24,0
+Nutrition,Botswana,3,56,59,0,3,3
+Nutrition,Jimma,3,334,334,0,0,0
+Nutrition,Low carbohydrate,6,27,30,0,6,2
+Nutrition,Malawi education,3,941,942,3,0,0
+Nutrition,Nutrient bar,9,35,35,0,9,0
+Nutrition,PRECONCEPT,4,1139,1277,4,0,4
+Nutrition,SMART Eating,3,668,668,3,0,0
+Nutrition,Skills for Change,5,256,295,0,0,0
+Nutrition,St Carlos,4,550,830,4,0,4
+Nutrition,Thai salt,2,219,219,0,0,0
+Nutrition,iLiNS Ghana,1,843,843,1,0,1
+Stroke,International Stroke,14,14363,19399,14,0,14
+WASH,WASH Bangladesh,12,1476,1650,12,0,12
+WASH,WASH Kenya,9,1117,1406,6,0,9

@@ -1,0 +1,32 @@
+trial,exposure,outcome,n,future_on_baseline
+Thai salt,Urinary Na (g/d),SBP,219,0.01795954512
+Thai salt,Urinary Na (g/d),DBP,219,0.01347630066
+St Carlos,Diet score,Fasting glucose,637,0.05734854488
+St Carlos,Diet score,SBP,550,0.1186236184
+St Carlos,Diet score,DBP,550,-0.002456043516
+Botswana,Pill-count dose (IU/d),25(OH)D,59,0.4551638067
+Botswana,Pill-count dose (IU/d),PTH,56,0.3807559774
+Botswana,Pill-count dose (IU/d),Calcium,58,-0.3706808244
+Low carbohydrate,Carbs (g/d),Weight,30,-0.3985726386
+Low carbohydrate,Carbs (g/d),HbA1c,29,-0.2820597714
+Low carbohydrate,Carbs (g/d),LDL,29,-0.201366631
+Low carbohydrate,Carbs (g/d),Triglycerides,30,-0.09321685257
+Low carbohydrate,Carbs (g/d),SBP,27,-0.01789322375
+Low carbohydrate,Carbs (g/d),DBP,28,-0.04368633302
+Skills for Change,Energy (kcal/d),BMI,295,-0.04184857459
+Skills for Change,Energy (kcal/d),HbA1c,266,0.01590292814
+Skills for Change,SFA (%E),LDL,257,0.000646945804
+Skills for Change,SFA (%E),TC,262,0.06069707122
+Skills for Change,Fiber (g/d),LDL,256,-0.1420516487
+SMART Eating,Fruit & veg (g/d),Salt intake,668,0.05194154198
+SMART Eating,Fruit & veg (g/d),Fat intake,668,0.1446333754
+SMART Eating,Fruit & veg (g/d),Sugar intake,668,-0.04060024578
+Nutrient bar,25(OH)D (ng/mL),LDL,35,-0.2160789795
+Nutrient bar,25(OH)D (ng/mL),Tg,35,-0.1790115258
+Nutrient bar,25(OH)D (ng/mL),SBP,35,-0.04182449658
+Nutrient bar,25(OH)D (ng/mL),DBP,35,0.1416972436
+Nutrient bar,25(OH)D (ng/mL),Wt,35,-0.1463164156
+Nutrient bar,FIBER (FFQ),LDL,35,-0.5928614942
+Nutrient bar,FIBER (FFQ),Tchol,35,-0.6229762974
+Nutrient bar,SATFAT (FFQ),LDL,35,-0.4852845706
+Nutrient bar,SATFAT (FFQ),Tchol,35,-0.5299346128

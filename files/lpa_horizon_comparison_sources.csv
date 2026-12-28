@@ -1,0 +1,3 @@
+endpoint_id,endpoint,model_hr,model_lower,model_upper,trial_hr,trial_lower,trial_upper,model_landmark_years,trial_median_followup_years,model_source_doi,trial_source_doi
+primary,Four-component MACE (urgent revascularization),0.88,0.86,0.90,1.02,0.90,1.15,5,4.7,10.1093/eurjpc/zwag562,10.1056/NEJMoa2610159
+three_component,Three-component MACE,0.90,0.89,0.92,1.01,0.88,1.16,5,4.7,10.1093/eurjpc/zwag562,10.1056/NEJMoa2610159

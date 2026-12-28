@@ -1,0 +1,2035 @@
+cell,method,informative,direction
+1,Crude,False,Not scored
+1,Background,False,Not scored
+1,Simple,False,Not scored
+1,Adjusted,False,Not scored
+1,Flexible,False,Not scored
+1,Within arm,False,Not scored
+1,Specification median,False,Not scored
+1,Split spec median,False,Not scored
+1,Score regression,False,Not scored
+1,PSM,False,Not scored
+1,PSM replacement,False,Not scored
+1,IPTW,False,Not scored
+1,Overlap,False,Not scored
+1,Restricted IPTW,False,Not scored
+1,Standardization,False,Not scored
+1,AIPW,False,Not scored
+1,Targeted mean,False,Not scored
+1,Cross-fit AIPW,False,Not scored
+2,Crude,False,Not scored
+2,Background,False,Not scored
+2,Simple,False,Not scored
+2,Adjusted,False,Not scored
+2,Flexible,False,Not scored
+2,Within arm,False,Not scored
+2,Specification median,False,Not scored
+2,Split spec median,False,Not scored
+2,Score regression,False,Not scored
+2,PSM,False,Not scored
+2,PSM replacement,False,Not scored
+2,IPTW,False,Not scored
+2,Overlap,False,Not scored
+2,Restricted IPTW,False,Not scored
+2,Standardization,False,Not scored
+2,AIPW,False,Not scored
+2,Targeted mean,False,Not scored
+2,Cross-fit AIPW,False,Not scored
+3,Crude,True,Projection unresolved
+3,Background,True,Projection unresolved
+3,Simple,True,Projection unresolved
+3,Adjusted,True,Projection unresolved
+3,Flexible,True,Projection unresolved
+3,Within arm,True,Projection unresolved
+3,Specification median,True,Not scored
+3,Split spec median,True,Not scored
+3,Score regression,True,Not scored
+3,Trial-style IPTW,True,Not scored
+3,PSM,True,Not scored
+3,PSM replacement,True,Not scored
+3,IPTW,True,Not scored
+3,Overlap,True,Not scored
+3,Restricted IPTW,True,Not scored
+3,Standardization,True,Not scored
+3,AIPW,True,Projection unresolved
+3,Targeted mean,True,Not scored
+3,Cross-fit AIPW,True,Projection unresolved
+4,Crude,False,Assignment unresolved
+4,Background,False,Assignment unresolved
+4,Simple,False,Assignment unresolved
+4,Adjusted,False,Assignment unresolved
+4,Flexible,False,Assignment unresolved
+4,Within arm,False,Assignment unresolved
+4,Specification median,False,Not scored
+4,Split spec median,False,Not scored
+4,Score regression,False,Not scored
+4,Trial-style IPTW,False,Not scored
+4,PSM,False,Not scored
+4,PSM replacement,False,Not scored
+4,IPTW,False,Not scored
+4,Overlap,False,Not scored
+4,Restricted IPTW,False,Not scored
+4,Standardization,False,Not scored
+4,AIPW,False,Assignment unresolved
+4,Targeted mean,False,Not scored
+4,Cross-fit AIPW,False,Assignment unresolved
+5,Crude,False,Assignment unresolved
+5,Background,False,Assignment unresolved
+5,Simple,False,Assignment unresolved
+5,Adjusted,False,Assignment unresolved
+5,Flexible,False,Assignment unresolved
+5,Within arm,False,Assignment unresolved
+5,Specification median,False,Not scored
+5,Split spec median,False,Not scored
+5,Score regression,False,Not scored
+5,Trial-style IPTW,False,Not scored
+5,PSM,False,Not scored
+5,PSM replacement,False,Not scored
+5,IPTW,False,Not scored
+5,Overlap,False,Not scored
+5,Restricted IPTW,False,Not scored
+5,Standardization,False,Not scored
+5,AIPW,False,Assignment unresolved
+5,Targeted mean,False,Not scored
+5,Cross-fit AIPW,False,Assignment unresolved
+6,Crude,False,Assignment unresolved
+6,Background,False,Assignment unresolved
+6,Simple,False,Assignment unresolved
+6,Adjusted,False,Assignment unresolved
+6,Flexible,False,Assignment unresolved
+6,Within arm,False,Assignment unresolved
+6,Specification median,False,Not scored
+6,Split spec median,False,Not scored
+6,Score regression,False,Not scored
+6,Trial-style IPTW,False,Not scored
+6,PSM,False,Not scored
+6,PSM replacement,False,Not scored
+6,IPTW,False,Not scored
+6,Overlap,False,Not scored
+6,Restricted IPTW,False,Not scored
+6,Standardization,False,Not scored
+6,AIPW,False,Assignment unresolved
+6,Targeted mean,False,Not scored
+6,Cross-fit AIPW,False,Assignment unresolved
+7,Crude,False,Assignment unresolved
+7,Background,False,Assignment unresolved
+7,Simple,False,Assignment unresolved
+7,Adjusted,False,Assignment unresolved
+7,Flexible,False,Assignment unresolved
+7,Within arm,False,Assignment unresolved
+7,Specification median,False,Not scored
+7,Split spec median,False,Not scored
+7,Score regression,False,Not scored
+7,PSM,False,Not scored
+7,PSM replacement,False,Not scored
+7,IPTW,False,Not scored
+7,Overlap,False,Not scored
+7,Restricted IPTW,False,Not scored
+7,Standardization,False,Not scored
+7,AIPW,False,Assignment unresolved
+7,Targeted mean,False,Not scored
+7,Cross-fit AIPW,False,Assignment unresolved
+8,Crude,False,Assignment unresolved
+8,Background,False,Assignment unresolved
+8,Simple,False,Assignment unresolved
+8,Adjusted,False,Assignment unresolved
+8,Flexible,False,Assignment unresolved
+8,Within arm,False,Assignment unresolved
+8,Specification median,False,Not scored
+8,Split spec median,False,Not scored
+8,Score regression,False,Not scored
+8,PSM,False,Not scored
+8,PSM replacement,False,Not scored
+8,IPTW,False,Not scored
+8,Overlap,False,Not scored
+8,Restricted IPTW,False,Not scored
+8,Standardization,False,Not scored
+8,AIPW,False,Assignment unresolved
+8,Targeted mean,False,Not scored
+8,Cross-fit AIPW,False,Assignment unresolved
+9,Crude,False,Assignment unresolved
+9,Background,False,Assignment unresolved
+9,Simple,False,Assignment unresolved
+9,Adjusted,False,Assignment unresolved
+9,Flexible,False,Assignment unresolved
+9,Within arm,False,Assignment unresolved
+9,Specification median,False,Not scored
+9,Split spec median,False,Not scored
+9,Score regression,False,Not scored
+9,PSM,False,Not scored
+9,PSM replacement,False,Not scored
+9,IPTW,False,Not scored
+9,Overlap,False,Not scored
+9,Restricted IPTW,False,Not scored
+9,Standardization,False,Not scored
+9,AIPW,False,Assignment unresolved
+9,Targeted mean,False,Not scored
+9,Cross-fit AIPW,False,Assignment unresolved
+10,Crude,False,Projection unresolved
+10,Background,False,Projection unresolved
+10,Simple,False,Projection unresolved
+10,Adjusted,False,Projection unresolved
+10,Flexible,False,Projection unresolved
+10,Within arm,False,Projection unresolved
+10,Specification median,False,Not scored
+10,Split spec median,False,Not scored
+10,Score regression,False,Not scored
+10,PSM,False,Not scored
+10,PSM replacement,False,Not scored
+10,IPTW,False,Not scored
+10,Overlap,False,Not scored
+10,Restricted IPTW,False,Not scored
+10,Standardization,False,Not scored
+10,AIPW,False,Projection unresolved
+10,Targeted mean,False,Not scored
+10,Cross-fit AIPW,False,Projection unresolved
+11,Crude,False,Not scored
+11,Background,False,Not scored
+11,Simple,False,Not scored
+11,Adjusted,False,Not scored
+11,Flexible,False,Not scored
+11,Within arm,False,Not scored
+11,Specification median,False,Not scored
+11,Split spec median,False,Not scored
+11,Score regression,False,Not scored
+11,PSM,False,Not scored
+11,PSM replacement,False,Not scored
+11,IPTW,False,Not scored
+11,Overlap,False,Not scored
+11,Restricted IPTW,False,Not scored
+11,Standardization,False,Not scored
+11,AIPW,False,Not scored
+11,Targeted mean,False,Not scored
+11,Cross-fit AIPW,False,Not scored
+12,Crude,False,Not scored
+12,Background,False,Not scored
+12,Simple,False,Not scored
+12,Adjusted,False,Not scored
+12,Flexible,False,Not scored
+12,Within arm,False,Not scored
+12,Specification median,False,Not scored
+12,Split spec median,False,Not scored
+12,Score regression,False,Not scored
+12,PSM,False,Not scored
+12,PSM replacement,False,Not scored
+12,IPTW,False,Not scored
+12,Overlap,False,Not scored
+12,Restricted IPTW,False,Not scored
+12,Standardization,False,Not scored
+12,AIPW,False,Not scored
+12,Targeted mean,False,Not scored
+12,Cross-fit AIPW,False,Not scored
+13,Crude,False,Assignment unresolved
+13,Background,False,Assignment unresolved
+13,Simple,False,Assignment unresolved
+13,Adjusted,False,Assignment unresolved
+13,Flexible,False,Assignment unresolved
+13,Within arm,False,Assignment unresolved
+13,Specification median,False,Not scored
+13,Split spec median,False,Not scored
+13,Score regression,False,Not scored
+13,PSM,False,Not scored
+13,PSM replacement,False,Not scored
+13,IPTW,False,Not scored
+13,Overlap,False,Not scored
+13,Restricted IPTW,False,Not scored
+13,Standardization,False,Not scored
+13,AIPW,False,Assignment unresolved
+13,Targeted mean,False,Not scored
+13,Cross-fit AIPW,False,Assignment unresolved
+14,Crude,False,Not scored
+14,Background,False,Not scored
+14,Simple,False,Not scored
+14,Adjusted,False,Not scored
+14,Flexible,False,Not scored
+14,Within arm,False,Not scored
+14,Specification median,False,Not scored
+14,Split spec median,False,Not scored
+14,Score regression,False,Not scored
+14,PSM,False,Not scored
+14,PSM replacement,False,Not scored
+14,IPTW,False,Not scored
+14,Overlap,False,Not scored
+14,Restricted IPTW,False,Not scored
+14,Standardization,False,Not scored
+14,AIPW,False,Not scored
+14,Targeted mean,False,Not scored
+14,Cross-fit AIPW,False,Not scored
+15,Crude,False,Not scored
+15,Background,False,Not scored
+15,Simple,False,Not scored
+15,Adjusted,False,Not scored
+15,Flexible,False,Not scored
+15,Within arm,False,Not scored
+15,Specification median,False,Not scored
+15,Split spec median,False,Not scored
+15,Score regression,False,Not scored
+15,PSM,False,Not scored
+15,PSM replacement,False,Not scored
+15,IPTW,False,Not scored
+15,Overlap,False,Not scored
+15,Restricted IPTW,False,Not scored
+15,Standardization,False,Not scored
+15,AIPW,False,Not scored
+15,Targeted mean,False,Not scored
+15,Cross-fit AIPW,False,Not scored
+16,Crude,False,Not scored
+16,Background,False,Not scored
+16,Simple,False,Not scored
+16,Adjusted,False,Not scored
+16,Flexible,False,Not scored
+16,Within arm,False,Not scored
+16,Group FE,False,Not scored
+16,Specification median,False,Not scored
+16,Split spec median,False,Not scored
+16,Score regression,False,Not scored
+16,PSM,False,Not scored
+16,PSM replacement,False,Not scored
+16,IPTW,False,Not scored
+16,Overlap,False,Not scored
+16,Restricted IPTW,False,Not scored
+16,Standardization,False,Not scored
+16,AIPW,False,Not scored
+16,Targeted mean,False,Not scored
+16,Cross-fit AIPW,False,Not scored
+17,Crude,False,Not scored
+17,Background,False,Not scored
+17,Simple,False,Not scored
+17,Adjusted,False,Not scored
+17,Flexible,False,Not scored
+17,Within arm,False,Not scored
+17,Group FE,False,Not scored
+17,Specification median,False,Not scored
+17,Split spec median,False,Not scored
+17,Score regression,False,Not scored
+17,PSM,False,Not scored
+17,PSM replacement,False,Not scored
+17,IPTW,False,Not scored
+17,Overlap,False,Not scored
+17,Restricted IPTW,False,Not scored
+17,Standardization,False,Not scored
+17,AIPW,False,Not scored
+17,Targeted mean,False,Not scored
+17,Cross-fit AIPW,False,Not scored
+18,Crude,False,Not scored
+18,Background,False,Not scored
+18,Simple,False,Not scored
+18,Adjusted,False,Not scored
+18,Flexible,False,Not scored
+18,Within arm,False,Not scored
+18,Group FE,False,Not scored
+18,Specification median,False,Not scored
+18,Split spec median,False,Not scored
+18,Score regression,False,Not scored
+18,PSM,False,Not scored
+18,PSM replacement,False,Not scored
+18,IPTW,False,Not scored
+18,Overlap,False,Not scored
+18,Restricted IPTW,False,Not scored
+18,Standardization,False,Not scored
+18,AIPW,False,Not scored
+18,Targeted mean,False,Not scored
+18,Cross-fit AIPW,False,Not scored
+19,Crude,False,Not scored
+19,Background,False,Not scored
+19,Simple,False,Not scored
+19,Adjusted,False,Not scored
+19,Flexible,False,Not scored
+19,Within arm,False,Not scored
+19,Group FE,False,Not scored
+19,Specification median,False,Not scored
+19,Split spec median,False,Not scored
+19,Score regression,False,Not scored
+19,PSM,False,Not scored
+19,PSM replacement,False,Not scored
+19,IPTW,False,Not scored
+19,Overlap,False,Not scored
+19,Restricted IPTW,False,Not scored
+19,Standardization,False,Not scored
+19,AIPW,False,Not scored
+19,Targeted mean,False,Not scored
+19,Cross-fit AIPW,False,Not scored
+20,Crude,False,Not scored
+20,Background,False,Not scored
+20,Simple,False,Not scored
+20,Adjusted,False,Not scored
+20,Flexible,False,Not scored
+20,Within arm,False,Not scored
+20,Group FE,False,Not scored
+20,Specification median,False,Not scored
+20,Split spec median,False,Not scored
+20,Score regression,False,Not scored
+20,PSM,False,Not scored
+20,PSM replacement,False,Not scored
+20,IPTW,False,Not scored
+20,Overlap,False,Not scored
+20,Restricted IPTW,False,Not scored
+20,Standardization,False,Not scored
+20,AIPW,False,Not scored
+20,Targeted mean,False,Not scored
+20,Cross-fit AIPW,False,Not scored
+21,Crude,False,Not scored
+21,Background,False,Not scored
+21,Simple,False,Not scored
+21,Adjusted,False,Not scored
+21,Flexible,False,Not scored
+21,Within arm,False,Not scored
+21,Group FE,False,Not scored
+21,Specification median,False,Not scored
+21,Split spec median,False,Not scored
+21,Score regression,False,Not scored
+21,Trial-style IPTW,False,Not scored
+21,PSM,False,Not scored
+21,PSM replacement,False,Not scored
+21,IPTW,False,Not scored
+21,Overlap,False,Not scored
+21,Restricted IPTW,False,Not scored
+21,Standardization,False,Not scored
+21,AIPW,False,Not scored
+21,Targeted mean,False,Not scored
+21,Cross-fit AIPW,False,Not scored
+22,Crude,False,Not scored
+22,Background,False,Not scored
+22,Simple,False,Not scored
+22,Adjusted,False,Not scored
+22,Flexible,False,Not scored
+22,Within arm,False,Not scored
+22,Group FE,False,Not scored
+22,Specification median,False,Not scored
+22,Split spec median,False,Not scored
+22,Score regression,False,Not scored
+22,Trial-style IPTW,False,Not scored
+22,PSM,False,Not scored
+22,PSM replacement,False,Not scored
+22,IPTW,False,Not scored
+22,Overlap,False,Not scored
+22,Restricted IPTW,False,Not scored
+22,Standardization,False,Not scored
+22,AIPW,False,Not scored
+22,Targeted mean,False,Not scored
+22,Cross-fit AIPW,False,Not scored
+23,Crude,False,Not scored
+23,Background,False,Not scored
+23,Simple,False,Not scored
+23,Adjusted,False,Not scored
+23,Flexible,False,Not scored
+23,Within arm,False,Not scored
+23,Group FE,False,Not scored
+23,Specification median,False,Not scored
+23,Split spec median,False,Not scored
+23,Score regression,False,Not scored
+23,Trial-style IPTW,False,Not scored
+23,PSM,False,Not scored
+23,PSM replacement,False,Not scored
+23,IPTW,False,Not scored
+23,Overlap,False,Not scored
+23,Restricted IPTW,False,Not scored
+23,Standardization,False,Not scored
+23,AIPW,False,Not scored
+23,Targeted mean,False,Not scored
+23,Cross-fit AIPW,False,Not scored
+24,Crude,False,Not scored
+24,Background,False,Not scored
+24,Simple,False,Not scored
+24,Adjusted,False,Not scored
+24,Flexible,False,Not scored
+24,Within arm,False,Not scored
+24,Specification median,False,Not scored
+24,Split spec median,False,Not scored
+24,Score regression,False,Not scored
+24,PSM,False,Not scored
+24,PSM replacement,False,Not scored
+24,IPTW,False,Not scored
+24,Overlap,False,Not scored
+24,Restricted IPTW,False,Not scored
+24,Standardization,False,Not scored
+24,AIPW,False,Not scored
+24,Targeted mean,False,Not scored
+24,Cross-fit AIPW,False,Not scored
+25,Crude,False,Not scored
+25,Background,False,Not scored
+25,Simple,False,Not scored
+25,Adjusted,False,Not scored
+25,Flexible,False,Not scored
+25,Within arm,False,Not scored
+25,Specification median,False,Not scored
+25,Split spec median,False,Not scored
+25,Score regression,False,Not scored
+25,PSM,False,Not scored
+25,PSM replacement,False,Not scored
+25,IPTW,False,Not scored
+25,Overlap,False,Not scored
+25,Restricted IPTW,False,Not scored
+25,Standardization,False,Not scored
+25,AIPW,False,Not scored
+25,Targeted mean,False,Not scored
+25,Cross-fit AIPW,False,Not scored
+26,Crude,False,Not scored
+26,Background,False,Not scored
+26,Simple,False,Not scored
+26,Adjusted,False,Not scored
+26,Flexible,False,Not scored
+26,Within arm,False,Not scored
+26,Specification median,False,Not scored
+26,Split spec median,False,Not scored
+26,Score regression,False,Not scored
+26,PSM,False,Not scored
+26,PSM replacement,False,Not scored
+26,IPTW,False,Not scored
+26,Overlap,False,Not scored
+26,Restricted IPTW,False,Not scored
+26,Standardization,False,Not scored
+26,AIPW,False,Not scored
+26,Targeted mean,False,Not scored
+26,Cross-fit AIPW,False,Not scored
+27,Crude,False,Not scored
+27,Background,False,Not scored
+27,Simple,False,Not scored
+27,Adjusted,False,Not scored
+27,Flexible,False,Not scored
+27,Within arm,False,Not scored
+27,Specification median,False,Not scored
+27,Split spec median,False,Not scored
+27,Score regression,False,Not scored
+27,PSM,False,Not scored
+27,PSM replacement,False,Not scored
+27,IPTW,False,Not scored
+27,Overlap,False,Not scored
+27,Restricted IPTW,False,Not scored
+27,Standardization,False,Not scored
+27,AIPW,False,Not scored
+27,Targeted mean,False,Not scored
+27,Cross-fit AIPW,False,Not scored
+28,Crude,False,Not scored
+28,Background,False,Not scored
+28,Simple,False,Not scored
+28,Adjusted,False,Not scored
+28,Flexible,False,Not scored
+28,Within arm,False,Not scored
+28,Specification median,False,Not scored
+28,Split spec median,False,Not scored
+28,Score regression,False,Not scored
+28,PSM,False,Not scored
+28,PSM replacement,False,Not scored
+28,IPTW,False,Not scored
+28,Overlap,False,Not scored
+28,Restricted IPTW,False,Not scored
+28,Standardization,False,Not scored
+28,AIPW,False,Not scored
+28,Targeted mean,False,Not scored
+28,Cross-fit AIPW,False,Not scored
+29,Crude,False,Not scored
+29,Background,False,Not scored
+29,Simple,False,Not scored
+29,Adjusted,False,Not scored
+29,Flexible,False,Not scored
+29,Within arm,False,Not scored
+29,Specification median,False,Not scored
+29,Split spec median,False,Not scored
+29,Score regression,False,Not scored
+29,PSM,False,Not scored
+29,PSM replacement,False,Not scored
+29,IPTW,False,Not scored
+29,Overlap,False,Not scored
+29,Restricted IPTW,False,Not scored
+29,Standardization,False,Not scored
+29,AIPW,False,Not scored
+29,Targeted mean,False,Not scored
+29,Cross-fit AIPW,False,Not scored
+30,Crude,False,Not scored
+30,Background,False,Not scored
+30,Simple,False,Not scored
+30,Adjusted,False,Not scored
+30,Flexible,False,Not scored
+30,Within arm,False,Not scored
+30,Specification median,False,Not scored
+30,Split spec median,False,Not scored
+30,Score regression,False,Not scored
+30,PSM,False,Not scored
+30,PSM replacement,False,Not scored
+30,IPTW,False,Not scored
+30,Overlap,False,Not scored
+30,Restricted IPTW,False,Not scored
+30,Standardization,False,Not scored
+30,AIPW,False,Not scored
+30,Targeted mean,False,Not scored
+30,Cross-fit AIPW,False,Not scored
+31,Crude,False,Not scored
+31,Background,False,Not scored
+31,Simple,False,Not scored
+31,Adjusted,False,Not scored
+31,Flexible,False,Not scored
+31,Within arm,False,Not scored
+31,Specification median,False,Not scored
+31,Split spec median,False,Not scored
+31,Score regression,False,Not scored
+31,PSM,False,Not scored
+31,PSM replacement,False,Not scored
+31,IPTW,False,Not scored
+31,Overlap,False,Not scored
+31,Restricted IPTW,False,Not scored
+31,Standardization,False,Not scored
+31,AIPW,False,Not scored
+31,Targeted mean,False,Not scored
+31,Cross-fit AIPW,False,Not scored
+32,Crude,False,Not scored
+32,Background,False,Not scored
+32,Simple,False,Not scored
+32,Adjusted,False,Not scored
+32,Flexible,False,Not scored
+32,Within arm,False,Not scored
+32,Specification median,False,Not scored
+32,Split spec median,False,Not scored
+32,Score regression,False,Not scored
+32,PSM,False,Not scored
+32,PSM replacement,False,Not scored
+32,IPTW,False,Not scored
+32,Overlap,False,Not scored
+32,Restricted IPTW,False,Not scored
+32,Standardization,False,Not scored
+32,AIPW,False,Not scored
+32,Targeted mean,False,Not scored
+32,Cross-fit AIPW,False,Not scored
+33,Crude,False,Not scored
+33,Background,False,Not scored
+33,Simple,False,Not scored
+33,Adjusted,False,Not scored
+33,Flexible,False,Not scored
+33,Within arm,False,Not scored
+33,Specification median,False,Not scored
+33,Split spec median,False,Not scored
+33,Score regression,False,Not scored
+33,PSM,False,Not scored
+33,PSM replacement,False,Not scored
+33,IPTW,False,Not scored
+33,Overlap,False,Not scored
+33,Restricted IPTW,False,Not scored
+33,Standardization,False,Not scored
+33,AIPW,False,Not scored
+33,Targeted mean,False,Not scored
+33,Cross-fit AIPW,False,Not scored
+34,Crude,False,Not scored
+34,Background,False,Not scored
+34,Simple,False,Not scored
+34,Adjusted,False,Not scored
+34,Flexible,False,Not scored
+34,Within arm,False,Not scored
+34,Specification median,False,Not scored
+34,Split spec median,False,Not scored
+34,Score regression,False,Not scored
+34,PSM,False,Not scored
+34,PSM replacement,False,Not scored
+34,IPTW,False,Not scored
+34,Overlap,False,Not scored
+34,Restricted IPTW,False,Not scored
+34,Standardization,False,Not scored
+34,AIPW,False,Not scored
+34,Targeted mean,False,Not scored
+34,Cross-fit AIPW,False,Not scored
+35,Crude,False,Not scored
+35,Background,False,Not scored
+35,Simple,False,Not scored
+35,Adjusted,False,Not scored
+35,Flexible,False,Not scored
+35,Within arm,False,Not scored
+35,Specification median,False,Not scored
+35,Split spec median,False,Not scored
+35,Score regression,False,Not scored
+35,PSM,False,Not scored
+35,PSM replacement,False,Not scored
+35,IPTW,False,Not scored
+35,Overlap,False,Not scored
+35,Restricted IPTW,False,Not scored
+35,Standardization,False,Not scored
+35,AIPW,False,Not scored
+35,Targeted mean,False,Not scored
+35,Cross-fit AIPW,False,Not scored
+36,Crude,False,Not scored
+36,Background,False,Not scored
+36,Simple,False,Not scored
+36,Adjusted,False,Not scored
+36,Flexible,False,Not scored
+36,Within arm,False,Not scored
+36,Specification median,False,Not scored
+36,Split spec median,False,Not scored
+36,Score regression,False,Not scored
+36,PSM,False,Not scored
+36,PSM replacement,False,Not scored
+36,IPTW,False,Not scored
+36,Overlap,False,Not scored
+36,Restricted IPTW,False,Not scored
+36,Standardization,False,Not scored
+36,AIPW,False,Not scored
+36,Targeted mean,False,Not scored
+36,Cross-fit AIPW,False,Not scored
+37,Crude,False,Not scored
+37,Background,False,Not scored
+37,Simple,False,Not scored
+37,Adjusted,False,Not scored
+37,Flexible,False,Not scored
+37,Within arm,False,Not scored
+37,Specification median,False,Not scored
+37,Split spec median,False,Not scored
+37,Score regression,False,Not scored
+37,PSM,False,Not scored
+37,PSM replacement,False,Not scored
+37,IPTW,False,Not scored
+37,Overlap,False,Not scored
+37,Restricted IPTW,False,Not scored
+37,Standardization,False,Not scored
+37,AIPW,False,Not scored
+37,Targeted mean,False,Not scored
+37,Cross-fit AIPW,False,Not scored
+38,Crude,False,Not scored
+38,Background,False,Not scored
+38,Simple,False,Not scored
+38,Adjusted,False,Not scored
+38,Flexible,False,Not scored
+38,Within arm,False,Not scored
+38,Specification median,False,Not scored
+38,Split spec median,False,Not scored
+38,Score regression,False,Not scored
+38,PSM,False,Not scored
+38,PSM replacement,False,Not scored
+38,IPTW,False,Not scored
+38,Overlap,False,Not scored
+38,Restricted IPTW,False,Not scored
+38,Standardization,False,Not scored
+38,AIPW,False,Not scored
+38,Targeted mean,False,Not scored
+38,Cross-fit AIPW,False,Not scored
+39,Crude,False,Not scored
+39,Background,False,Not scored
+39,Simple,False,Not scored
+39,Adjusted,False,Not scored
+39,Flexible,False,Not scored
+39,Within arm,False,Not scored
+39,Specification median,False,Not scored
+39,Split spec median,False,Not scored
+39,Score regression,False,Not scored
+39,PSM,False,Not scored
+39,PSM replacement,False,Not scored
+39,IPTW,False,Not scored
+39,Overlap,False,Not scored
+39,Restricted IPTW,False,Not scored
+39,Standardization,False,Not scored
+39,AIPW,False,Not scored
+39,Targeted mean,False,Not scored
+39,Cross-fit AIPW,False,Not scored
+40,Crude,False,Not scored
+40,Background,False,Not scored
+40,Simple,False,Not scored
+40,Adjusted,False,Not scored
+40,Flexible,False,Not scored
+40,Within arm,False,Not scored
+40,Specification median,False,Not scored
+40,Split spec median,False,Not scored
+40,Score regression,False,Not scored
+40,PSM,False,Not scored
+40,PSM replacement,False,Not scored
+40,IPTW,False,Not scored
+40,Overlap,False,Not scored
+40,Restricted IPTW,False,Not scored
+40,Standardization,False,Not scored
+40,AIPW,False,Not scored
+40,Targeted mean,False,Not scored
+40,Cross-fit AIPW,False,Not scored
+41,Crude,False,Not scored
+41,Background,False,Not scored
+41,Simple,False,Not scored
+41,Adjusted,False,Not scored
+41,Flexible,False,Not scored
+41,Within arm,False,Not scored
+41,Specification median,False,Not scored
+41,Split spec median,False,Not scored
+41,Score regression,False,Not scored
+41,PSM,False,Not scored
+41,PSM replacement,False,Not scored
+41,IPTW,False,Not scored
+41,Overlap,False,Not scored
+41,Restricted IPTW,False,Not scored
+41,Standardization,False,Not scored
+41,AIPW,False,Not scored
+41,Targeted mean,False,Not scored
+41,Cross-fit AIPW,False,Not scored
+42,Crude,False,Not scored
+42,Background,False,Not scored
+42,Simple,False,Not scored
+42,Adjusted,False,Not scored
+42,Flexible,False,Not scored
+42,Within arm,False,Not scored
+42,Specification median,False,Not scored
+42,Split spec median,False,Not scored
+42,Score regression,False,Not scored
+42,PSM,False,Not scored
+42,PSM replacement,False,Not scored
+42,IPTW,False,Not scored
+42,Overlap,False,Not scored
+42,Restricted IPTW,False,Not scored
+42,Standardization,False,Not scored
+42,AIPW,False,Not scored
+42,Targeted mean,False,Not scored
+42,Cross-fit AIPW,False,Not scored
+43,Crude,False,Not scored
+43,Background,False,Not scored
+43,Simple,False,Not scored
+43,Adjusted,False,Not scored
+43,Flexible,False,Not scored
+43,Within arm,False,Not scored
+43,Specification median,False,Not scored
+43,Split spec median,False,Not scored
+43,Score regression,False,Not scored
+43,PSM,False,Not scored
+43,PSM replacement,False,Not scored
+43,IPTW,False,Not scored
+43,Overlap,False,Not scored
+43,Restricted IPTW,False,Not scored
+43,Standardization,False,Not scored
+43,AIPW,False,Not scored
+43,Targeted mean,False,Not scored
+43,Cross-fit AIPW,False,Not scored
+44,Crude,False,Not scored
+44,Background,False,Not scored
+44,Simple,False,Not scored
+44,Adjusted,False,Not scored
+44,Flexible,False,Not scored
+44,Within arm,False,Not scored
+44,Specification median,False,Not scored
+44,Split spec median,False,Not scored
+44,Score regression,False,Not scored
+44,PSM,False,Not scored
+44,PSM replacement,False,Not scored
+44,IPTW,False,Not scored
+44,Overlap,False,Not scored
+44,Restricted IPTW,False,Not scored
+44,Standardization,False,Not scored
+44,AIPW,False,Not scored
+44,Targeted mean,False,Not scored
+44,Cross-fit AIPW,False,Not scored
+45,Crude,False,Not scored
+45,Background,False,Not scored
+45,Simple,False,Not scored
+45,Adjusted,False,Not scored
+45,Flexible,False,Not scored
+45,Within arm,False,Not scored
+45,Specification median,False,Not scored
+45,Split spec median,False,Not scored
+45,Score regression,False,Not scored
+45,PSM,False,Not scored
+45,PSM replacement,False,Not scored
+45,IPTW,False,Not scored
+45,Overlap,False,Not scored
+45,Restricted IPTW,False,Not scored
+45,Standardization,False,Not scored
+45,AIPW,False,Not scored
+45,Targeted mean,False,Not scored
+45,Cross-fit AIPW,False,Not scored
+46,Crude,False,Not scored
+46,Background,False,Not scored
+46,Simple,False,Not scored
+46,Adjusted,False,Not scored
+46,Flexible,False,Not scored
+46,Within arm,False,Not scored
+46,Specification median,False,Not scored
+46,Split spec median,False,Not scored
+46,Score regression,False,Not scored
+46,PSM,False,Not scored
+46,PSM replacement,False,Not scored
+46,IPTW,False,Not scored
+46,Overlap,False,Not scored
+46,Restricted IPTW,False,Not scored
+46,Standardization,False,Not scored
+46,AIPW,False,Not scored
+46,Targeted mean,False,Not scored
+46,Cross-fit AIPW,False,Not scored
+47,Crude,False,Not scored
+47,Background,False,Not scored
+47,Simple,False,Not scored
+47,Adjusted,False,Not scored
+47,Flexible,False,Not scored
+47,Within arm,False,Not scored
+47,Specification median,False,Not scored
+47,Split spec median,False,Not scored
+47,Score regression,False,Not scored
+47,PSM,False,Not scored
+47,PSM replacement,False,Not scored
+47,IPTW,False,Not scored
+47,Overlap,False,Not scored
+47,Restricted IPTW,False,Not scored
+47,Standardization,False,Not scored
+47,AIPW,False,Not scored
+47,Targeted mean,False,Not scored
+47,Cross-fit AIPW,False,Not scored
+48,Crude,False,Not scored
+48,Background,False,Not scored
+48,Simple,False,Not scored
+48,Adjusted,False,Not scored
+48,Flexible,False,Not scored
+48,Within arm,False,Not scored
+48,Specification median,False,Not scored
+48,Split spec median,False,Not scored
+48,Score regression,False,Not scored
+48,PSM,False,Not scored
+48,PSM replacement,False,Not scored
+48,IPTW,False,Not scored
+48,Overlap,False,Not scored
+48,Restricted IPTW,False,Not scored
+48,Standardization,False,Not scored
+48,AIPW,False,Not scored
+48,Targeted mean,False,Not scored
+48,Cross-fit AIPW,False,Not scored
+49,Crude,False,Not scored
+49,Background,False,Not scored
+49,Simple,False,Not scored
+49,Adjusted,False,Not scored
+49,Flexible,False,Not scored
+49,Within arm,False,Not scored
+49,Specification median,False,Not scored
+49,Split spec median,False,Not scored
+49,Score regression,False,Not scored
+49,PSM,False,Not scored
+49,PSM replacement,False,Not scored
+49,IPTW,False,Not scored
+49,Overlap,False,Not scored
+49,Restricted IPTW,False,Not scored
+49,Standardization,False,Not scored
+49,AIPW,False,Not scored
+49,Targeted mean,False,Not scored
+49,Cross-fit AIPW,False,Not scored
+50,Crude,False,Not scored
+50,Background,False,Not scored
+50,Simple,False,Not scored
+50,Adjusted,False,Not scored
+50,Flexible,False,Not scored
+50,Within arm,False,Not scored
+50,Specification median,False,Not scored
+50,Split spec median,False,Not scored
+50,Score regression,False,Not scored
+50,PSM,False,Not scored
+50,PSM replacement,False,Not scored
+50,IPTW,False,Not scored
+50,Overlap,False,Not scored
+50,Restricted IPTW,False,Not scored
+50,Standardization,False,Not scored
+50,AIPW,False,Not scored
+50,Targeted mean,False,Not scored
+50,Cross-fit AIPW,False,Not scored
+51,Crude,False,Not scored
+51,Background,False,Not scored
+51,Simple,False,Not scored
+51,Adjusted,False,Not scored
+51,Flexible,False,Not scored
+51,Within arm,False,Not scored
+51,Specification median,False,Not scored
+51,Split spec median,False,Not scored
+51,Score regression,False,Not scored
+51,PSM,False,Not scored
+51,PSM replacement,False,Not scored
+51,IPTW,False,Not scored
+51,Overlap,False,Not scored
+51,Restricted IPTW,False,Not scored
+51,Standardization,False,Not scored
+51,AIPW,False,Not scored
+51,Targeted mean,False,Not scored
+51,Cross-fit AIPW,False,Not scored
+52,Crude,False,Not scored
+52,Background,False,Not scored
+52,Simple,False,Not scored
+52,Adjusted,False,Not scored
+52,Flexible,False,Not scored
+52,Within arm,False,Not scored
+52,Specification median,False,Not scored
+52,Split spec median,False,Not scored
+52,Score regression,False,Not scored
+52,PSM,False,Not scored
+52,PSM replacement,False,Not scored
+52,IPTW,False,Not scored
+52,Overlap,False,Not scored
+52,Restricted IPTW,False,Not scored
+52,Standardization,False,Not scored
+52,AIPW,False,Not scored
+52,Targeted mean,False,Not scored
+52,Cross-fit AIPW,False,Not scored
+53,Crude,False,Not scored
+53,Background,False,Not scored
+53,Simple,False,Not scored
+53,Adjusted,False,Not scored
+53,Flexible,False,Not scored
+53,Within arm,False,Not scored
+53,Specification median,False,Not scored
+53,Split spec median,False,Not scored
+53,Score regression,False,Not scored
+53,PSM,False,Not scored
+53,PSM replacement,False,Not scored
+53,IPTW,False,Not scored
+53,Overlap,False,Not scored
+53,Restricted IPTW,False,Not scored
+53,Standardization,False,Not scored
+53,AIPW,False,Not scored
+53,Targeted mean,False,Not scored
+53,Cross-fit AIPW,False,Not scored
+54,Crude,False,Not scored
+54,Background,False,Not scored
+54,Simple,False,Not scored
+54,Adjusted,False,Not scored
+54,Flexible,False,Not scored
+54,Within arm,False,Not scored
+54,Specification median,False,Not scored
+54,Split spec median,False,Not scored
+54,Score regression,False,Not scored
+54,PSM,False,Not scored
+54,PSM replacement,False,Not scored
+54,IPTW,False,Not scored
+54,Overlap,False,Not scored
+54,Restricted IPTW,False,Not scored
+54,Standardization,False,Not scored
+54,AIPW,False,Not scored
+54,Targeted mean,False,Not scored
+54,Cross-fit AIPW,False,Not scored
+55,Crude,False,Not scored
+55,Background,False,Not scored
+55,Simple,False,Not scored
+55,Adjusted,False,Not scored
+55,Flexible,False,Not scored
+55,Within arm,False,Not scored
+55,Specification median,False,Not scored
+55,Split spec median,False,Not scored
+55,Score regression,False,Not scored
+55,PSM,False,Not scored
+55,PSM replacement,False,Not scored
+55,IPTW,False,Not scored
+55,Overlap,False,Not scored
+55,Restricted IPTW,False,Not scored
+55,Standardization,False,Not scored
+55,AIPW,False,Not scored
+55,Targeted mean,False,Not scored
+55,Cross-fit AIPW,False,Not scored
+56,Crude,False,Not scored
+56,Background,False,Not scored
+56,Simple,False,Not scored
+56,Adjusted,False,Not scored
+56,Flexible,False,Not scored
+56,Within arm,False,Not scored
+56,Specification median,False,Not scored
+56,Split spec median,False,Not scored
+56,Score regression,False,Not scored
+56,PSM,False,Not scored
+56,PSM replacement,False,Not scored
+56,IPTW,False,Not scored
+56,Overlap,False,Not scored
+56,Restricted IPTW,False,Not scored
+56,Standardization,False,Not scored
+56,AIPW,False,Not scored
+56,Targeted mean,False,Not scored
+56,Cross-fit AIPW,False,Not scored
+57,Crude,False,Not scored
+57,Background,False,Not scored
+57,Simple,False,Not scored
+57,Adjusted,False,Not scored
+57,Flexible,False,Not scored
+57,Within arm,False,Not scored
+57,Specification median,False,Not scored
+57,Split spec median,False,Not scored
+57,Score regression,False,Not scored
+57,PSM,False,Not scored
+57,PSM replacement,False,Not scored
+57,IPTW,False,Not scored
+57,Overlap,False,Not scored
+57,Restricted IPTW,False,Not scored
+57,Standardization,False,Not scored
+57,AIPW,False,Not scored
+57,Targeted mean,False,Not scored
+57,Cross-fit AIPW,False,Not scored
+58,Crude,False,Not scored
+58,Background,False,Not scored
+58,Simple,False,Not scored
+58,Adjusted,False,Not scored
+58,Flexible,False,Not scored
+58,Within arm,False,Not scored
+58,Specification median,False,Not scored
+58,Split spec median,False,Not scored
+58,Score regression,False,Not scored
+58,PSM,False,Not scored
+58,PSM replacement,False,Not scored
+58,IPTW,False,Not scored
+58,Overlap,False,Not scored
+58,Restricted IPTW,False,Not scored
+58,Standardization,False,Not scored
+58,AIPW,False,Not scored
+58,Targeted mean,False,Not scored
+58,Cross-fit AIPW,False,Not scored
+59,Crude,False,Not scored
+59,Background,False,Not scored
+59,Simple,False,Not scored
+59,Adjusted,False,Not scored
+59,Flexible,False,Not scored
+59,Within arm,False,Not scored
+59,Specification median,False,Not scored
+59,Split spec median,False,Not scored
+59,Score regression,False,Not scored
+59,PSM,False,Not scored
+59,PSM replacement,False,Not scored
+59,IPTW,False,Not scored
+59,Overlap,False,Not scored
+59,Restricted IPTW,False,Not scored
+59,Standardization,False,Not scored
+59,AIPW,False,Not scored
+59,Targeted mean,False,Not scored
+59,Cross-fit AIPW,False,Not scored
+60,Crude,False,Not scored
+60,Background,False,Not scored
+60,Simple,False,Not scored
+60,Adjusted,False,Not scored
+60,Flexible,False,Not scored
+60,Within arm,False,Not scored
+60,Specification median,False,Not scored
+60,Split spec median,False,Not scored
+60,Score regression,False,Not scored
+60,PSM,False,Not scored
+60,PSM replacement,False,Not scored
+60,IPTW,False,Not scored
+60,Overlap,False,Not scored
+60,Restricted IPTW,False,Not scored
+60,Standardization,False,Not scored
+60,AIPW,False,Not scored
+60,Targeted mean,False,Not scored
+60,Cross-fit AIPW,False,Not scored
+61,Crude,False,Not scored
+61,Background,False,Not scored
+61,Simple,False,Not scored
+61,Adjusted,False,Not scored
+61,Flexible,False,Not scored
+61,Within arm,False,Not scored
+61,Specification median,False,Not scored
+61,Split spec median,False,Not scored
+61,Score regression,False,Not scored
+61,PSM,False,Not scored
+61,PSM replacement,False,Not scored
+61,IPTW,False,Not scored
+61,Overlap,False,Not scored
+61,Restricted IPTW,False,Not scored
+61,Standardization,False,Not scored
+61,AIPW,False,Not scored
+61,Targeted mean,False,Not scored
+61,Cross-fit AIPW,False,Not scored
+62,Crude,False,Not scored
+62,Background,False,Not scored
+62,Simple,False,Not scored
+62,Adjusted,False,Not scored
+62,Flexible,False,Not scored
+62,Within arm,False,Not scored
+62,Specification median,False,Not scored
+62,Split spec median,False,Not scored
+62,Score regression,False,Not scored
+62,PSM,False,Not scored
+62,PSM replacement,False,Not scored
+62,IPTW,False,Not scored
+62,Overlap,False,Not scored
+62,Restricted IPTW,False,Not scored
+62,Standardization,False,Not scored
+62,AIPW,False,Not scored
+62,Targeted mean,False,Not scored
+62,Cross-fit AIPW,False,Not scored
+63,Crude,False,Not scored
+63,Background,False,Not scored
+63,Simple,False,Not scored
+63,Adjusted,False,Not scored
+63,Flexible,False,Not scored
+63,Within arm,False,Not scored
+63,Specification median,False,Not scored
+63,Split spec median,False,Not scored
+63,Score regression,False,Not scored
+63,PSM,False,Not scored
+63,PSM replacement,False,Not scored
+63,IPTW,False,Not scored
+63,Overlap,False,Not scored
+63,Restricted IPTW,False,Not scored
+63,Standardization,False,Not scored
+63,AIPW,False,Not scored
+63,Targeted mean,False,Not scored
+63,Cross-fit AIPW,False,Not scored
+64,Crude,False,Not scored
+64,Background,False,Not scored
+64,Simple,False,Not scored
+64,Adjusted,False,Not scored
+64,Flexible,False,Not scored
+64,Within arm,False,Not scored
+64,Specification median,False,Not scored
+64,Split spec median,False,Not scored
+64,Score regression,False,Not scored
+64,PSM,False,Not scored
+64,PSM replacement,False,Not scored
+64,IPTW,False,Not scored
+64,Overlap,False,Not scored
+64,Restricted IPTW,False,Not scored
+64,Standardization,False,Not scored
+64,AIPW,False,Not scored
+64,Targeted mean,False,Not scored
+64,Cross-fit AIPW,False,Not scored
+65,Crude,False,Assignment unresolved
+65,Background,False,Assignment unresolved
+65,Simple,False,Assignment unresolved
+65,Adjusted,False,Assignment unresolved
+65,Flexible,False,Assignment unresolved
+65,Within arm,False,Assignment unresolved
+65,Specification median,False,Not scored
+65,Split spec median,False,Not scored
+65,Score regression,False,Not scored
+65,Trial-style IPTW,False,Not scored
+65,PSM,False,Not scored
+65,PSM replacement,False,Not scored
+65,IPTW,False,Not scored
+65,Overlap,False,Not scored
+65,Restricted IPTW,False,Not scored
+65,Standardization,False,Not scored
+65,AIPW,False,Assignment unresolved
+65,Targeted mean,False,Not scored
+65,Cross-fit AIPW,False,Assignment unresolved
+66,Crude,False,Assignment unresolved
+66,Background,False,Assignment unresolved
+66,Simple,False,Assignment unresolved
+66,Adjusted,False,Assignment unresolved
+66,Flexible,False,Assignment unresolved
+66,Within arm,False,Assignment unresolved
+66,Specification median,False,Not scored
+66,Split spec median,False,Not scored
+66,Score regression,False,Not scored
+66,Trial-style IPTW,False,Not scored
+66,PSM,False,Not scored
+66,PSM replacement,False,Not scored
+66,IPTW,False,Not scored
+66,Overlap,False,Not scored
+66,Restricted IPTW,False,Not scored
+66,Standardization,False,Not scored
+66,AIPW,False,Assignment unresolved
+66,Targeted mean,False,Not scored
+66,Cross-fit AIPW,False,Assignment unresolved
+67,Crude,False,Assignment unresolved
+67,Background,False,Assignment unresolved
+67,Simple,False,Assignment unresolved
+67,Adjusted,False,Assignment unresolved
+67,Flexible,False,Assignment unresolved
+67,Within arm,False,Assignment unresolved
+67,Specification median,False,Not scored
+67,Split spec median,False,Not scored
+67,Score regression,False,Not scored
+67,Trial-style IPTW,False,Not scored
+67,PSM,False,Not scored
+67,PSM replacement,False,Not scored
+67,IPTW,False,Not scored
+67,Overlap,False,Not scored
+67,Restricted IPTW,False,Not scored
+67,Standardization,False,Not scored
+67,AIPW,False,Assignment unresolved
+67,Targeted mean,False,Not scored
+67,Cross-fit AIPW,False,Assignment unresolved
+68,Crude,False,Assignment unresolved
+68,Background,False,Assignment unresolved
+68,Simple,False,Assignment unresolved
+68,Adjusted,False,Assignment unresolved
+68,Flexible,False,Assignment unresolved
+68,Within arm,False,Assignment unresolved
+68,Specification median,False,Not scored
+68,Split spec median,False,Not scored
+68,Score regression,False,Not scored
+68,Trial-style IPTW,False,Not scored
+68,PSM,False,Not scored
+68,PSM replacement,False,Not scored
+68,IPTW,False,Not scored
+68,Overlap,False,Not scored
+68,Restricted IPTW,False,Not scored
+68,Standardization,False,Not scored
+68,AIPW,False,Assignment unresolved
+68,Targeted mean,False,Not scored
+68,Cross-fit AIPW,False,Assignment unresolved
+69,Crude,True,Projection unresolved
+69,Background,True,Projection unresolved
+69,Simple,True,Projection unresolved
+69,Adjusted,True,Projection unresolved
+69,Flexible,True,Projection unresolved
+69,Within arm,True,Projection unresolved
+69,Specification median,True,Not scored
+69,Score regression,True,Not scored
+69,Trial-style IPTW,True,Not scored
+69,PSM,True,Not scored
+69,PSM replacement,True,Not scored
+69,IPTW,True,Not scored
+69,Overlap,True,Not scored
+69,Restricted IPTW,True,Not scored
+69,Standardization,True,Not scored
+69,AIPW,True,Projection unresolved
+69,Targeted mean,True,Not scored
+69,Cross-fit AIPW,True,Projection unresolved
+70,Crude,False,Not scored
+70,Background,False,Not scored
+70,Simple,False,Not scored
+70,Adjusted,False,Not scored
+70,Flexible,False,Not scored
+70,Within arm,False,Not scored
+70,Specification median,False,Not scored
+70,Split spec median,False,Not scored
+70,Score regression,False,Not scored
+70,Trial-style IPTW,False,Not scored
+70,PSM,False,Not scored
+70,PSM replacement,False,Not scored
+70,IPTW,False,Not scored
+70,Overlap,False,Not scored
+70,Restricted IPTW,False,Not scored
+70,Standardization,False,Not scored
+70,AIPW,False,Not scored
+70,Targeted mean,False,Not scored
+70,Cross-fit AIPW,False,Not scored
+71,Crude,False,Not scored
+71,Background,False,Not scored
+71,Simple,False,Not scored
+71,Adjusted,False,Not scored
+71,Flexible,False,Not scored
+71,Within arm,False,Not scored
+71,Specification median,False,Not scored
+71,Split spec median,False,Not scored
+71,Score regression,False,Not scored
+71,Trial-style IPTW,False,Not scored
+71,PSM,False,Not scored
+71,PSM replacement,False,Not scored
+71,IPTW,False,Not scored
+71,Overlap,False,Not scored
+71,Restricted IPTW,False,Not scored
+71,Standardization,False,Not scored
+71,AIPW,False,Not scored
+71,Targeted mean,False,Not scored
+71,Cross-fit AIPW,False,Not scored
+72,Crude,False,Not scored
+72,Background,False,Not scored
+72,Simple,False,Not scored
+72,Adjusted,False,Not scored
+72,Flexible,False,Not scored
+72,Within arm,False,Not scored
+72,Specification median,False,Not scored
+72,Split spec median,False,Not scored
+72,Score regression,False,Not scored
+72,Trial-style IPTW,False,Not scored
+72,PSM,False,Not scored
+72,PSM replacement,False,Not scored
+72,IPTW,False,Not scored
+72,Overlap,False,Not scored
+72,Restricted IPTW,False,Not scored
+72,Standardization,False,Not scored
+72,AIPW,False,Not scored
+72,Targeted mean,False,Not scored
+72,Cross-fit AIPW,False,Not scored
+73,Crude,False,Not scored
+73,Background,False,Not scored
+73,Simple,False,Not scored
+73,Adjusted,False,Not scored
+73,Flexible,False,Not scored
+73,Within arm,False,Not scored
+73,Specification median,False,Not scored
+73,Split spec median,False,Not scored
+73,Score regression,False,Not scored
+73,PSM,False,Not scored
+73,PSM replacement,False,Not scored
+73,IPTW,False,Not scored
+73,Overlap,False,Not scored
+73,Restricted IPTW,False,Not scored
+73,Standardization,False,Not scored
+73,AIPW,False,Not scored
+73,Targeted mean,False,Not scored
+73,Cross-fit AIPW,False,Not scored
+74,Crude,False,Not scored
+74,Background,False,Not scored
+74,Simple,False,Not scored
+74,Adjusted,False,Not scored
+74,Flexible,False,Not scored
+74,Within arm,False,Not scored
+74,Specification median,False,Not scored
+74,Split spec median,False,Not scored
+74,Score regression,False,Not scored
+74,PSM,False,Not scored
+74,PSM replacement,False,Not scored
+74,IPTW,False,Not scored
+74,Overlap,False,Not scored
+74,Restricted IPTW,False,Not scored
+74,Standardization,False,Not scored
+74,AIPW,False,Not scored
+74,Targeted mean,False,Not scored
+74,Cross-fit AIPW,False,Not scored
+75,Crude,False,Not scored
+75,Background,False,Not scored
+75,Simple,False,Not scored
+75,Adjusted,False,Not scored
+75,Flexible,False,Not scored
+75,Within arm,False,Not scored
+75,Specification median,False,Not scored
+75,Split spec median,False,Not scored
+75,Score regression,False,Not scored
+75,PSM,False,Not scored
+75,PSM replacement,False,Not scored
+75,IPTW,False,Not scored
+75,Overlap,False,Not scored
+75,Restricted IPTW,False,Not scored
+75,Standardization,False,Not scored
+75,AIPW,False,Not scored
+75,Targeted mean,False,Not scored
+75,Cross-fit AIPW,False,Not scored
+76,Crude,False,Assignment unresolved
+76,Background,False,Assignment unresolved
+76,Simple,False,Assignment unresolved
+76,Adjusted,False,Assignment unresolved
+76,Flexible,False,Assignment unresolved
+76,Within arm,False,Assignment unresolved
+76,Group FE,False,Assignment unresolved
+76,Specification median,False,Not scored
+76,Score regression,False,Not scored
+76,PSM,False,Not scored
+76,PSM replacement,False,Not scored
+76,IPTW,False,Not scored
+76,Overlap,False,Not scored
+76,Restricted IPTW,False,Not scored
+76,Standardization,False,Not scored
+76,AIPW,False,Assignment unresolved
+76,Targeted mean,False,Not scored
+76,Cross-fit AIPW,False,Assignment unresolved
+77,Crude,False,Assignment unresolved
+77,Background,False,Assignment unresolved
+77,Simple,False,Assignment unresolved
+77,Adjusted,False,Assignment unresolved
+77,Flexible,False,Assignment unresolved
+77,Within arm,False,Assignment unresolved
+77,Group FE,False,Assignment unresolved
+77,Specification median,False,Not scored
+77,Score regression,False,Not scored
+77,Trial-style IPTW,False,Not scored
+77,PSM,False,Not scored
+77,PSM replacement,False,Not scored
+77,IPTW,False,Not scored
+77,Overlap,False,Not scored
+77,Restricted IPTW,False,Not scored
+77,Standardization,False,Not scored
+77,AIPW,False,Assignment unresolved
+77,Targeted mean,False,Not scored
+77,Cross-fit AIPW,False,Assignment unresolved
+78,Crude,False,Assignment unresolved
+78,Background,False,Assignment unresolved
+78,Simple,False,Assignment unresolved
+78,Adjusted,False,Assignment unresolved
+78,Flexible,False,Assignment unresolved
+78,Within arm,False,Assignment unresolved
+78,Group FE,False,Assignment unresolved
+78,Specification median,False,Not scored
+78,Score regression,False,Not scored
+78,Trial-style IPTW,False,Not scored
+78,PSM,False,Not scored
+78,PSM replacement,False,Not scored
+78,IPTW,False,Not scored
+78,Overlap,False,Not scored
+78,Restricted IPTW,False,Not scored
+78,Standardization,False,Not scored
+78,AIPW,False,Assignment unresolved
+78,Targeted mean,False,Not scored
+78,Cross-fit AIPW,False,Assignment unresolved
+79,Crude,False,Assignment unresolved
+79,Background,False,Assignment unresolved
+79,Simple,False,Assignment unresolved
+79,Adjusted,False,Assignment unresolved
+79,Flexible,False,Assignment unresolved
+79,Within arm,False,Assignment unresolved
+79,Group FE,False,Assignment unresolved
+79,Specification median,False,Not scored
+79,Score regression,False,Not scored
+79,PSM,False,Not scored
+79,PSM replacement,False,Not scored
+79,IPTW,False,Not scored
+79,Overlap,False,Not scored
+79,Restricted IPTW,False,Not scored
+79,Standardization,False,Not scored
+79,AIPW,False,Assignment unresolved
+79,Targeted mean,False,Not scored
+79,Cross-fit AIPW,False,Assignment unresolved
+80,Crude,True,Projection unresolved
+80,Background,True,Projection unresolved
+80,Simple,True,Projection unresolved
+80,Adjusted,True,Projection unresolved
+80,Flexible,True,Projection unresolved
+80,Within arm,True,Projection unresolved
+80,Group FE,True,Projection unresolved
+80,Specification median,True,Not scored
+80,Score regression,True,Not scored
+80,Trial-style IPTW,True,Not scored
+80,PSM,True,Not scored
+80,PSM replacement,True,Not scored
+80,IPTW,True,Not scored
+80,Overlap,True,Not scored
+80,Restricted IPTW,True,Not scored
+80,Standardization,True,Not scored
+80,AIPW,True,Projection unresolved
+80,Targeted mean,True,Not scored
+80,Cross-fit AIPW,True,Projection unresolved
+81,Crude,True,Projection unresolved
+81,Background,True,Projection unresolved
+81,Simple,True,Projection unresolved
+81,Adjusted,True,Projection unresolved
+81,Flexible,True,Projection unresolved
+81,Within arm,True,Projection unresolved
+81,Group FE,True,Projection unresolved
+81,Specification median,True,Not scored
+81,Score regression,True,Not scored
+81,Trial-style IPTW,True,Not scored
+81,PSM,True,Not scored
+81,PSM replacement,True,Not scored
+81,IPTW,True,Not scored
+81,Overlap,True,Not scored
+81,Restricted IPTW,True,Not scored
+81,Standardization,True,Not scored
+81,AIPW,True,Projection unresolved
+81,Targeted mean,True,Not scored
+81,Cross-fit AIPW,True,Projection unresolved
+82,Crude,False,Assignment unresolved
+82,Background,False,Assignment unresolved
+82,Simple,False,Assignment unresolved
+82,Adjusted,False,Assignment unresolved
+82,Flexible,False,Assignment unresolved
+82,Within arm,False,Assignment unresolved
+82,Group FE,False,Assignment unresolved
+82,Specification median,False,Not scored
+82,Score regression,False,Not scored
+82,PSM,False,Not scored
+82,PSM replacement,False,Not scored
+82,IPTW,False,Not scored
+82,Overlap,False,Not scored
+82,Restricted IPTW,False,Not scored
+82,Standardization,False,Not scored
+82,AIPW,False,Assignment unresolved
+82,Targeted mean,False,Not scored
+82,Cross-fit AIPW,False,Assignment unresolved
+83,Crude,False,Assignment unresolved
+83,Background,False,Assignment unresolved
+83,Simple,False,Assignment unresolved
+83,Adjusted,False,Assignment unresolved
+83,Flexible,False,Assignment unresolved
+83,Within arm,False,Assignment unresolved
+83,Group FE,False,Assignment unresolved
+83,Specification median,False,Not scored
+83,Score regression,False,Not scored
+83,Trial-style IPTW,False,Not scored
+83,PSM,False,Not scored
+83,PSM replacement,False,Not scored
+83,IPTW,False,Not scored
+83,Overlap,False,Not scored
+83,Restricted IPTW,False,Not scored
+83,Standardization,False,Not scored
+83,AIPW,False,Assignment unresolved
+83,Targeted mean,False,Not scored
+83,Cross-fit AIPW,False,Assignment unresolved
+84,Crude,False,Assignment unresolved
+84,Background,False,Assignment unresolved
+84,Simple,False,Assignment unresolved
+84,Adjusted,False,Assignment unresolved
+84,Flexible,False,Assignment unresolved
+84,Within arm,False,Assignment unresolved
+84,Group FE,False,Assignment unresolved
+84,Specification median,False,Not scored
+84,Score regression,False,Not scored
+84,Trial-style IPTW,False,Not scored
+84,PSM,False,Not scored
+84,PSM replacement,False,Not scored
+84,IPTW,False,Not scored
+84,Overlap,False,Not scored
+84,Restricted IPTW,False,Not scored
+84,Standardization,False,Not scored
+84,AIPW,False,Assignment unresolved
+84,Targeted mean,False,Not scored
+84,Cross-fit AIPW,False,Assignment unresolved
+85,Crude,False,Assignment unresolved
+85,Background,False,Assignment unresolved
+85,Simple,False,Assignment unresolved
+85,Adjusted,False,Assignment unresolved
+85,Flexible,False,Assignment unresolved
+85,Within arm,False,Assignment unresolved
+85,Group FE,False,Assignment unresolved
+85,Specification median,False,Not scored
+85,Score regression,False,Not scored
+85,Trial-style IPTW,False,Not scored
+85,PSM,False,Not scored
+85,PSM replacement,False,Not scored
+85,IPTW,False,Not scored
+85,Overlap,False,Not scored
+85,Restricted IPTW,False,Not scored
+85,Standardization,False,Not scored
+85,AIPW,False,Assignment unresolved
+85,Targeted mean,False,Not scored
+85,Cross-fit AIPW,False,Assignment unresolved
+86,Crude,False,Assignment unresolved
+86,Background,False,Assignment unresolved
+86,Simple,False,Assignment unresolved
+86,Adjusted,False,Assignment unresolved
+86,Flexible,False,Assignment unresolved
+86,Within arm,False,Assignment unresolved
+86,Group FE,False,Assignment unresolved
+86,Specification median,False,Not scored
+86,Score regression,False,Not scored
+86,Trial-style IPTW,False,Not scored
+86,PSM,False,Not scored
+86,PSM replacement,False,Not scored
+86,IPTW,False,Not scored
+86,Overlap,False,Not scored
+86,Restricted IPTW,False,Not scored
+86,Standardization,False,Not scored
+86,AIPW,False,Assignment unresolved
+86,Targeted mean,False,Not scored
+86,Cross-fit AIPW,False,Assignment unresolved
+87,Crude,False,Assignment unresolved
+87,Background,False,Assignment unresolved
+87,Simple,False,Assignment unresolved
+87,Adjusted,False,Assignment unresolved
+87,Flexible,False,Assignment unresolved
+87,Within arm,False,Assignment unresolved
+87,Group FE,False,Assignment unresolved
+87,Specification median,False,Not scored
+87,Score regression,False,Not scored
+87,Trial-style IPTW,False,Not scored
+87,PSM,False,Not scored
+87,PSM replacement,False,Not scored
+87,IPTW,False,Not scored
+87,Overlap,False,Not scored
+87,Restricted IPTW,False,Not scored
+87,Standardization,False,Not scored
+87,AIPW,False,Assignment unresolved
+87,Targeted mean,False,Not scored
+87,Cross-fit AIPW,False,Assignment unresolved
+88,Crude,False,Assignment unresolved
+88,Background,False,Assignment unresolved
+88,Simple,False,Assignment unresolved
+88,Adjusted,False,Assignment unresolved
+88,Flexible,False,Assignment unresolved
+88,Within arm,False,Assignment unresolved
+88,Group FE,False,Assignment unresolved
+88,Specification median,False,Not scored
+88,Score regression,False,Not scored
+88,Trial-style IPTW,False,Not scored
+88,PSM,False,Not scored
+88,PSM replacement,False,Not scored
+88,IPTW,False,Not scored
+88,Overlap,False,Not scored
+88,Restricted IPTW,False,Not scored
+88,Standardization,False,Not scored
+88,AIPW,False,Assignment unresolved
+88,Targeted mean,False,Not scored
+88,Cross-fit AIPW,False,Assignment unresolved
+89,Crude,False,Assignment unresolved
+89,Background,False,Assignment unresolved
+89,Simple,False,Assignment unresolved
+89,Adjusted,False,Assignment unresolved
+89,Flexible,False,Assignment unresolved
+89,Within arm,False,Assignment unresolved
+89,Group FE,False,Assignment unresolved
+89,Specification median,False,Not scored
+89,Score regression,False,Not scored
+89,Trial-style IPTW,False,Not scored
+89,PSM,False,Not scored
+89,PSM replacement,False,Not scored
+89,IPTW,False,Not scored
+89,Overlap,False,Not scored
+89,Restricted IPTW,False,Not scored
+89,Standardization,False,Not scored
+89,AIPW,False,Assignment unresolved
+89,Targeted mean,False,Not scored
+89,Cross-fit AIPW,False,Assignment unresolved
+90,Crude,False,Assignment unresolved
+90,Background,False,Assignment unresolved
+90,Simple,False,Assignment unresolved
+90,Adjusted,False,Assignment unresolved
+90,Flexible,False,Assignment unresolved
+90,Within arm,False,Assignment unresolved
+90,Group FE,False,Assignment unresolved
+90,Specification median,False,Not scored
+90,Score regression,False,Not scored
+90,Trial-style IPTW,False,Not scored
+90,PSM,False,Not scored
+90,PSM replacement,False,Not scored
+90,IPTW,False,Not scored
+90,Overlap,False,Not scored
+90,Restricted IPTW,False,Not scored
+90,Standardization,False,Not scored
+90,AIPW,False,Assignment unresolved
+90,Targeted mean,False,Not scored
+90,Cross-fit AIPW,False,Assignment unresolved
+91,Crude,False,Assignment unresolved
+91,Background,False,Assignment unresolved
+91,Simple,False,Assignment unresolved
+91,Adjusted,False,Assignment unresolved
+91,Flexible,False,Assignment unresolved
+91,Within arm,False,Assignment unresolved
+91,Group FE,False,Assignment unresolved
+91,Specification median,False,Not scored
+91,Score regression,False,Not scored
+91,Trial-style IPTW,False,Not scored
+91,PSM,False,Not scored
+91,PSM replacement,False,Not scored
+91,IPTW,False,Not scored
+91,Overlap,False,Not scored
+91,Restricted IPTW,False,Not scored
+91,Standardization,False,Not scored
+91,AIPW,False,Assignment unresolved
+91,Targeted mean,False,Not scored
+91,Cross-fit AIPW,False,Assignment unresolved
+92,Crude,False,Assignment unresolved
+92,Background,False,Assignment unresolved
+92,Simple,False,Assignment unresolved
+92,Adjusted,False,Assignment unresolved
+92,Flexible,False,Assignment unresolved
+92,Within arm,False,Assignment unresolved
+92,Group FE,False,Assignment unresolved
+92,Specification median,False,Not scored
+92,Score regression,False,Not scored
+92,Trial-style IPTW,False,Not scored
+92,PSM,False,Not scored
+92,PSM replacement,False,Not scored
+92,IPTW,False,Not scored
+92,Overlap,False,Not scored
+92,Restricted IPTW,False,Not scored
+92,Standardization,False,Not scored
+92,AIPW,False,Assignment unresolved
+92,Targeted mean,False,Not scored
+92,Cross-fit AIPW,False,Assignment unresolved
+93,Crude,True,Projection unresolved
+93,Background,True,Projection unresolved
+93,Simple,True,Projection unresolved
+93,Adjusted,True,Projection unresolved
+93,Flexible,True,Projection unresolved
+93,Within arm,True,Projection unresolved
+93,Group FE,True,Opposite
+93,Specification median,True,Not scored
+93,Score regression,True,Not scored
+93,Trial-style IPTW,True,Not scored
+93,PSM,True,Not scored
+93,PSM replacement,True,Not scored
+93,IPTW,True,Not scored
+93,Overlap,True,Not scored
+93,Restricted IPTW,True,Not scored
+93,Standardization,True,Not scored
+93,AIPW,True,Projection unresolved
+93,Targeted mean,True,Not scored
+93,Cross-fit AIPW,True,Projection unresolved
+94,Crude,False,Assignment unresolved
+94,Background,False,Assignment unresolved
+94,Simple,False,Assignment unresolved
+94,Adjusted,False,Assignment unresolved
+94,Flexible,False,Assignment unresolved
+94,Within arm,False,Assignment unresolved
+94,Group FE,False,Assignment unresolved
+94,Specification median,False,Not scored
+94,Score regression,False,Not scored
+94,Trial-style IPTW,False,Not scored
+94,PSM,False,Not scored
+94,PSM replacement,False,Not scored
+94,IPTW,False,Not scored
+94,Overlap,False,Not scored
+94,Restricted IPTW,False,Not scored
+94,Standardization,False,Not scored
+94,AIPW,False,Assignment unresolved
+94,Targeted mean,False,Not scored
+94,Cross-fit AIPW,False,Assignment unresolved
+95,Crude,False,Assignment unresolved
+95,Background,False,Assignment unresolved
+95,Simple,False,Assignment unresolved
+95,Adjusted,False,Assignment unresolved
+95,Flexible,False,Assignment unresolved
+95,Within arm,False,Assignment unresolved
+95,Group FE,False,Assignment unresolved
+95,Specification median,False,Not scored
+95,Score regression,False,Not scored
+95,Trial-style IPTW,False,Not scored
+95,PSM,False,Not scored
+95,PSM replacement,False,Not scored
+95,IPTW,False,Not scored
+95,Overlap,False,Not scored
+95,Restricted IPTW,False,Not scored
+95,Standardization,False,Not scored
+95,AIPW,False,Assignment unresolved
+95,Targeted mean,False,Not scored
+95,Cross-fit AIPW,False,Assignment unresolved
+96,Crude,False,Assignment unresolved
+96,Background,False,Assignment unresolved
+96,Simple,False,Assignment unresolved
+96,Adjusted,False,Assignment unresolved
+96,Flexible,False,Assignment unresolved
+96,Within arm,False,Assignment unresolved
+96,Group FE,False,Assignment unresolved
+96,Specification median,False,Not scored
+96,Score regression,False,Not scored
+96,Trial-style IPTW,False,Not scored
+96,PSM,False,Not scored
+96,PSM replacement,False,Not scored
+96,IPTW,False,Not scored
+96,Overlap,False,Not scored
+96,Restricted IPTW,False,Not scored
+96,Standardization,False,Not scored
+96,AIPW,False,Assignment unresolved
+96,Targeted mean,False,Not scored
+96,Cross-fit AIPW,False,Assignment unresolved
+97,Crude,False,Assignment unresolved
+97,Background,False,Assignment unresolved
+97,Simple,False,Assignment unresolved
+97,Adjusted,False,Assignment unresolved
+97,Flexible,False,Assignment unresolved
+97,Within arm,False,Assignment unresolved
+97,Group FE,False,Assignment unresolved
+97,Specification median,False,Not scored
+97,Score regression,False,Not scored
+97,Trial-style IPTW,False,Not scored
+97,PSM,False,Not scored
+97,PSM replacement,False,Not scored
+97,IPTW,False,Not scored
+97,Overlap,False,Not scored
+97,Restricted IPTW,False,Not scored
+97,Standardization,False,Not scored
+97,AIPW,False,Assignment unresolved
+97,Targeted mean,False,Not scored
+97,Cross-fit AIPW,False,Assignment unresolved
+98,Crude,False,Assignment unresolved
+98,Background,False,Assignment unresolved
+98,Simple,False,Assignment unresolved
+98,Adjusted,False,Assignment unresolved
+98,Flexible,False,Assignment unresolved
+98,Within arm,False,Assignment unresolved
+98,Group FE,False,Assignment unresolved
+98,Specification median,False,Not scored
+98,Score regression,False,Not scored
+98,Trial-style IPTW,False,Not scored
+98,PSM,False,Not scored
+98,PSM replacement,False,Not scored
+98,IPTW,False,Not scored
+98,Overlap,False,Not scored
+98,Restricted IPTW,False,Not scored
+98,Standardization,False,Not scored
+98,AIPW,False,Assignment unresolved
+98,Targeted mean,False,Not scored
+98,Cross-fit AIPW,False,Assignment unresolved
+99,Crude,False,Assignment unresolved
+99,Background,False,Assignment unresolved
+99,Simple,False,Assignment unresolved
+99,Adjusted,False,Assignment unresolved
+99,Flexible,False,Assignment unresolved
+99,Within arm,False,Assignment unresolved
+99,Group FE,False,Assignment unresolved
+99,Specification median,False,Not scored
+99,Score regression,False,Not scored
+99,Trial-style IPTW,False,Not scored
+99,PSM,False,Not scored
+99,PSM replacement,False,Not scored
+99,IPTW,False,Not scored
+99,Overlap,False,Not scored
+99,Restricted IPTW,False,Not scored
+99,Standardization,False,Not scored
+99,AIPW,False,Assignment unresolved
+99,Targeted mean,False,Not scored
+99,Cross-fit AIPW,False,Assignment unresolved
+100,Crude,False,Assignment unresolved
+100,Background,False,Assignment unresolved
+100,Simple,False,Assignment unresolved
+100,Adjusted,False,Assignment unresolved
+100,Flexible,False,Assignment unresolved
+100,Within arm,False,Assignment unresolved
+100,Group FE,False,Assignment unresolved
+100,Specification median,False,Not scored
+100,Score regression,False,Not scored
+100,Trial-style IPTW,False,Not scored
+100,PSM,False,Not scored
+100,PSM replacement,False,Not scored
+100,IPTW,False,Not scored
+100,Overlap,False,Not scored
+100,Restricted IPTW,False,Not scored
+100,Standardization,False,Not scored
+100,AIPW,False,Assignment unresolved
+100,Targeted mean,False,Not scored
+100,Cross-fit AIPW,False,Assignment unresolved
+101,Crude,False,Assignment unresolved
+101,Background,False,Assignment unresolved
+101,Simple,False,Assignment unresolved
+101,Adjusted,False,Assignment unresolved
+101,Flexible,False,Assignment unresolved
+101,Within arm,False,Assignment unresolved
+101,Group FE,False,Assignment unresolved
+101,Specification median,False,Not scored
+101,Score regression,False,Not scored
+101,Trial-style IPTW,False,Not scored
+101,PSM,False,Not scored
+101,PSM replacement,False,Not scored
+101,IPTW,False,Not scored
+101,Overlap,False,Not scored
+101,Restricted IPTW,False,Not scored
+101,Standardization,False,Not scored
+101,AIPW,False,Assignment unresolved
+101,Targeted mean,False,Not scored
+101,Cross-fit AIPW,False,Assignment unresolved
+102,Crude,False,Assignment unresolved
+102,Background,False,Assignment unresolved
+102,Simple,False,Assignment unresolved
+102,Adjusted,False,Assignment unresolved
+102,Flexible,False,Assignment unresolved
+102,Within arm,False,Assignment unresolved
+102,Group FE,False,Assignment unresolved
+102,Specification median,False,Not scored
+102,Score regression,False,Not scored
+102,Trial-style IPTW,False,Not scored
+102,PSM,False,Not scored
+102,PSM replacement,False,Not scored
+102,IPTW,False,Not scored
+102,Overlap,False,Not scored
+102,Restricted IPTW,False,Not scored
+102,Standardization,False,Not scored
+102,AIPW,False,Assignment unresolved
+102,Targeted mean,False,Not scored
+102,Cross-fit AIPW,False,Assignment unresolved
+103,Crude,True,Same
+103,Background,True,Same
+103,Simple,True,Same
+103,Adjusted,True,Same
+103,Flexible,True,Same
+103,Within arm,True,Same
+103,Group FE,True,Same
+103,Specification median,True,Not scored
+103,Score regression,True,Not scored
+103,Trial-style IPTW,True,Not scored
+103,PSM,True,Not scored
+103,PSM replacement,True,Not scored
+103,IPTW,True,Not scored
+103,Overlap,True,Not scored
+103,Restricted IPTW,True,Not scored
+103,Standardization,True,Not scored
+103,AIPW,True,Same
+103,Targeted mean,True,Not scored
+103,Cross-fit AIPW,True,Same
+104,Crude,False,Assignment unresolved
+104,Background,False,Assignment unresolved
+104,Simple,False,Assignment unresolved
+104,Adjusted,False,Assignment unresolved
+104,Flexible,False,Assignment unresolved
+104,Within arm,False,Assignment unresolved
+104,Group FE,False,Assignment unresolved
+104,Specification median,False,Not scored
+104,Score regression,False,Not scored
+104,Trial-style IPTW,False,Not scored
+104,PSM,False,Not scored
+104,PSM replacement,False,Not scored
+104,IPTW,False,Not scored
+104,Overlap,False,Not scored
+104,Restricted IPTW,False,Not scored
+104,Standardization,False,Not scored
+104,AIPW,False,Assignment unresolved
+104,Targeted mean,False,Not scored
+104,Cross-fit AIPW,False,Assignment unresolved
+105,Crude,False,Assignment unresolved
+105,Background,False,Assignment unresolved
+105,Simple,False,Assignment unresolved
+105,Adjusted,False,Assignment unresolved
+105,Flexible,False,Assignment unresolved
+105,Within arm,False,Assignment unresolved
+105,Group FE,False,Assignment unresolved
+105,Specification median,False,Not scored
+105,Score regression,False,Not scored
+105,Trial-style IPTW,False,Not scored
+105,PSM,False,Not scored
+105,PSM replacement,False,Not scored
+105,IPTW,False,Not scored
+105,Overlap,False,Not scored
+105,Restricted IPTW,False,Not scored
+105,Standardization,False,Not scored
+105,AIPW,False,Assignment unresolved
+105,Targeted mean,False,Not scored
+105,Cross-fit AIPW,False,Assignment unresolved
+106,Crude,False,Assignment unresolved
+106,Background,False,Assignment unresolved
+106,Simple,False,Assignment unresolved
+106,Adjusted,False,Assignment unresolved
+106,Flexible,False,Assignment unresolved
+106,Within arm,False,Assignment unresolved
+106,Group FE,False,Assignment unresolved
+106,Specification median,False,Not scored
+106,Score regression,False,Not scored
+106,Trial-style IPTW,False,Not scored
+106,PSM,False,Not scored
+106,PSM replacement,False,Not scored
+106,IPTW,False,Not scored
+106,Overlap,False,Not scored
+106,Restricted IPTW,False,Not scored
+106,Standardization,False,Not scored
+106,AIPW,False,Assignment unresolved
+106,Targeted mean,False,Not scored
+106,Cross-fit AIPW,False,Assignment unresolved
+107,Crude,False,Assignment unresolved
+107,Background,False,Assignment unresolved
+107,Simple,False,Assignment unresolved
+107,Adjusted,False,Assignment unresolved
+107,Flexible,False,Assignment unresolved
+107,Within arm,False,Assignment unresolved
+107,Group FE,False,Assignment unresolved
+107,Specification median,False,Not scored
+107,Score regression,False,Not scored
+107,Trial-style IPTW,False,Not scored
+107,PSM,False,Not scored
+107,PSM replacement,False,Not scored
+107,IPTW,False,Not scored
+107,Overlap,False,Not scored
+107,Restricted IPTW,False,Not scored
+107,Standardization,False,Not scored
+107,AIPW,False,Assignment unresolved
+107,Targeted mean,False,Not scored
+107,Cross-fit AIPW,False,Assignment unresolved
+108,Crude,False,Assignment unresolved
+108,Background,False,Assignment unresolved
+108,Simple,False,Assignment unresolved
+108,Adjusted,False,Assignment unresolved
+108,Flexible,False,Assignment unresolved
+108,Within arm,False,Assignment unresolved
+108,Group FE,False,Assignment unresolved
+108,Specification median,False,Not scored
+108,Score regression,False,Not scored
+108,Trial-style IPTW,False,Not scored
+108,PSM,False,Not scored
+108,PSM replacement,False,Not scored
+108,IPTW,False,Not scored
+108,Overlap,False,Not scored
+108,Restricted IPTW,False,Not scored
+108,Standardization,False,Not scored
+108,AIPW,False,Assignment unresolved
+108,Targeted mean,False,Not scored
+108,Cross-fit AIPW,False,Assignment unresolved
+109,Crude,False,Assignment unresolved
+109,Background,False,Assignment unresolved
+109,Simple,False,Assignment unresolved
+109,Adjusted,False,Assignment unresolved
+109,Flexible,False,Assignment unresolved
+109,Within arm,False,Assignment unresolved
+109,Group FE,False,Assignment unresolved
+109,Specification median,False,Not scored
+109,Score regression,False,Not scored
+109,Trial-style IPTW,False,Not scored
+109,PSM,False,Not scored
+109,PSM replacement,False,Not scored
+109,IPTW,False,Not scored
+109,Overlap,False,Not scored
+109,Restricted IPTW,False,Not scored
+109,Standardization,False,Not scored
+109,AIPW,False,Assignment unresolved
+109,Targeted mean,False,Not scored
+109,Cross-fit AIPW,False,Assignment unresolved
+110,Crude,False,Assignment unresolved
+110,Background,False,Assignment unresolved
+110,Simple,False,Assignment unresolved
+110,Adjusted,False,Assignment unresolved
+110,Flexible,False,Assignment unresolved
+110,Within arm,False,Assignment unresolved
+110,Group FE,False,Assignment unresolved
+110,Specification median,False,Not scored
+110,Score regression,False,Not scored
+110,Trial-style IPTW,False,Not scored
+110,PSM,False,Not scored
+110,PSM replacement,False,Not scored
+110,IPTW,False,Not scored
+110,Overlap,False,Not scored
+110,Restricted IPTW,False,Not scored
+110,Standardization,False,Not scored
+110,AIPW,False,Assignment unresolved
+110,Targeted mean,False,Not scored
+110,Cross-fit AIPW,False,Assignment unresolved

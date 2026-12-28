@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lp(a)HORIZON: forecast vs. trial | Causal Benchmarks</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="horizon.css">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://causalbenchmarks.com/horizon.html">
+<meta name="description" content="Compare the Lp(a)HORIZON trial result with the preceding observational forecast.">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html#explorer" aria-label="Causal Benchmarks home">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <path d="M4 21V15M11 29V7M18 34V2M25 29V7M32 21V15" stroke="#08786f" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="m18 10 8 8-8 8-8-8z" fill="#fff"/><path d="m18 13 5 5-5 5-5-5z" fill="#de612d"/>
+      </svg>Causal Benchmarks
+    </a>
+    <nav aria-label="Study sections">
+      <a href="index.html#explorer">Explorer</a><a href="index.html#trials">Trials</a><a href="index.html#surveys">Surveys</a><a href="index.html#pairs" aria-label="Study pairs"><span><span class="longNav">Study </span>pairs</span></a><a href="index.html#figures">Figures</a><a href="index.html#methods">Methods</a>
+    </nav>
+    <a class="paper" target="_blank" rel="noopener" href="files/paper.pdf">Read paper <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+</header>
+<main class="wrap horizon" id="main" tabindex="-1">
+  <a class="kicker" href="index.html#figures">← Figure library</a>
+  <h1>Lp(a)HORIZON: forecast vs. trial</h1>
+  <p class="hzLead">A mechanistic model predicted a 12% lower hazard of major cardiovascular events with pelacarsen. The randomized trial found no clear benefit over placebo.</p>
+  <figure class="panel">
+    <picture>
+      <source media="(max-width: 820px)" srcset="fig/horizon-small.svg">
+      <img src="fig/horizon.svg" alt="Four-component MACE (urgent revascularization): Forecast 0.88 (95% PPI 0.86 to 0.90). Four-component MACE (urgent revascularization): Trial 1.02 (95% CI 0.90 to 1.15). Three-component MACE: Forecast 0.90 (95% PPI 0.89 to 0.92). Three-component MACE: Trial 1.01 (95% CI 0.88 to 1.16).">
+    </picture>
+    <figcaption>
+      <p>The primary endpoint combined cardiovascular death, nonfatal heart attack, nonfatal stroke and urgent coronary revascularization. The three-component endpoint omitted revascularization.</p>
+      <div><a href="fig/horizon.svg" download="LpaHORIZON.svg">Figure (SVG)</a><a href="files/lpa_horizon_comparison_sources.csv" download>Data (CSV)</a></div>
+    </figcaption>
+  </figure>
+  <div class="hzRead">
+    <section>
+      <h2>What did the forecast miss?</h2>
+      <p>The predicted primary hazard ratio of 0.88 fell below the trial’s 95% confidence interval (0.90 to 1.15). The trial estimate was 1.02. On the secondary endpoint, the forecast fell inside the trial interval. Both trial intervals included 1.00, so neither result establishes benefit or harm.</p>
+    </section>
+    <section>
+      <h2>What do the intervals mean?</h2>
+      <p>The forecast interval describes variation across simulations under the model’s assumptions at 5 years. It cannot account for every way the model might be wrong. The trial interval reflects sampling uncertainty after a median follow-up of 4.7 years. The two intervals do not measure the same uncertainty.</p>
+    </section>
+  </div>
+  <section class="hzSources">
+    <h2>Sources and scope</h2>
+    <p>The authors recorded their prediction before the trial results were announced. This comparison uses published estimates, not an independent reconstruction of the model. It is a mechanistic simulation, not an observational target-trial emulation, and does not count toward the nutrition recovery scores.</p>
+    <div>
+      <a href="https://doi.org/10.1093/eurjpc/zwag562">Peyronnet et al. · Forecast ↗</a>
+      <a href="https://doi.org/10.1056/NEJMoa2610159">Cho et al. · Trial ↗</a>
+      <a href="https://doi.org/10.5281/zenodo.20509955">Dated archive ↗</a>
+      <a href="files/supplement.pdf#page=108">Supplement · Table S83</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>Causal Benchmarks <span class="sep">/</span> Jordan Lasker · Texas Tech University</span><div><a href="files/supplement.pdf" target="_blank" rel="noopener">Supplement</a><a href="files/figure_atlas.pdf" target="_blank" rel="noopener">Figure atlas</a><a href="files/sources.json" download>Source manifest</a></div></footer>
+</body>
+</html>

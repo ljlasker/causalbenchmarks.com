@@ -1,0 +1,15 @@
+family,trial,comparisons,n_min,n_max,sparse,rare,trial_style
+Coding sensitivity,St Carlos births,9,613,648,0,0,6
+Concurrent,LIFEstyle,6,117,151,2,0,0
+Feeding proxy,A&T Bangladesh,2,998,998,0,0,1
+Feeding proxy,A&T Vietnam,2,1002,1002,0,0,2
+Feeding proxy,Lira Uganda,1,1735,1735,0,0,1
+Linked growth,VINAVAC,24,116,166,0,0,0
+Program coverage,Sindh LNS,4,639,862,0,0,0
+Program coverage,WASH Bangladesh LNS,12,976,1639,0,0,12
+Program coverage,WASH Kenya LNS,12,861,1911,0,0,6
+Repeated diet,CHANGE,54,118,219,1,6,0
+Repeated diet,DIETFITS subset,9,49,49,9,0,0
+Repeated diet,LIFEstyle,9,144,188,1,0,0
+Repeated diet,St Carlos births,24,639,842,0,6,16
+Repeated diet,VINAVAC,8,170,171,0,4,0

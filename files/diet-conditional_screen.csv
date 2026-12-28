@@ -1,0 +1,28 @@
+method,direction,comparisons
+AIPW,Projection unresolved,5
+AIPW,Same,3
+Adjusted,Projection unresolved,3
+Adjusted,Same,5
+Background,Projection unresolved,6
+Background,Same,2
+Cross-fit AIPW,Projection unresolved,6
+Cross-fit AIPW,Same,2
+Crude,Projection unresolved,7
+Crude,Same,1
+Flexible,Projection unresolved,5
+Flexible,Same,3
+IPTW,Not scored,8
+Overlap,Not scored,8
+PSM,Not scored,8
+PSM replacement,Not scored,8
+Restricted IPTW,Not scored,8
+Score regression,Not scored,8
+Simple,Projection unresolved,6
+Simple,Same,2
+Specification median,Not scored,8
+Split spec median,Not scored,8
+Standardization,Not scored,8
+Targeted mean,Not scored,8
+Trial-style IPTW,Not scored,4
+Within arm,Projection unresolved,7
+Within arm,Same,1
